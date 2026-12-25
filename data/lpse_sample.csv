@@ -1,0 +1,615 @@
+paket_id,instansi,jenis_pengadaan,metode,pagu_rp,nilai_kontrak_rp,jumlah_penawar,tanggal_pengumuman,tanggal_kontrak,nama_penyedia,indikasi_anomali
+PKT-0534,Dinas Lingkungan Hidup,barang,tender,425000000.0,307726000.0,8,2024-03-04,2024-04-04,PT Cahaya Teknologi,0
+PKT-0545,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1937300000.0,1575715000.0,8,2024-03-08,2024-04-11,PT Karya Teknologi,0
+PKT-0042,Dinas Sosial,barang,tender,1653800000.0,1429419000.0,7,2024-04-18,2024-05-23,PT Sejahtera Konstruksi,0
+PKT-0149,Dinas PUPR Kota,barang,tender,1741300000.0,1481723000.0,8,2024-04-22,2024-05-27,PT Sejahtera Persada,0
+PKT-0112,RSUD Daerah,jasa_konstruksi,tender,960900000.0,852127000.0,4,2024-10-29,2024-11-18,PT Mandiri Sentosa,0
+PKT-0294,Dinas Sosial,jasa_lainnya,tender,6176800000.0,5495110000.0,5,2024-02-06,2024-02-24,PT Karya Teknologi,0
+PKT-0436,Sekretariat Daerah,jasa_konstruksi,tender,2798000000.0,2252459000.0,3,2024-02-17,2024-03-18,PT Karya Konstruksi,0
+PKT-0408,Dinas Sosial,barang,tender,2137600000.0,1682826000.0,4,2024-08-16,2024-09-25,PT Sinar Bersama,0
+PKT-0312,RSUD Daerah,barang,tender,632200000.0,496311000.0,5,2024-03-19,2024-04-30,PT Bintang Konstruksi,0
+PKT-0024,RSUD Daerah,jasa_konsultansi,seleksi,721000000.0,567391000.0,6,2024-02-17,2024-03-21,PT Cahaya Sentosa,0
+PKT-0243,Dinas Perhubungan,jasa_konstruksi,tender,3055800000.0,2612848000.0,4,2024-08-05,2024-09-16,PT Lestari Sentosa,0
+PKT-0186,Dinas Lingkungan Hidup,barang,tender,819100000.0,645238000.0,4,2024-06-21,2024-08-02,PT Bintang Persada,0
+PKT-0522,Dinas Pendidikan Provinsi,barang,tender,6758000000.0,4932225000.0,6,2024-07-11,2024-08-20,PT Cahaya Konstruksi,0
+PKT-0497,Dinas Lingkungan Hidup,jasa_lainnya,tender,1469000000.0,1159403000.0,6,2024-05-10,2024-05-30,PT Karya Abadi,0
+PKT-F10,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,5154000000.0,4954000000.0,2,2024-06-14,2024-06-17,PT Karya Bersama,1
+PKT-0302,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,2348600000.0,1741766000.0,7,2024-02-05,2024-02-27,PT Sejahtera Konstruksi,0
+PKT-0376,Sekretariat Daerah,barang,tender,2511800000.0,2006097000.0,3,2024-11-03,2024-12-12,PT Puncak Sentosa,0
+PKT-0201,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,159932000.0,1,2024-02-28,2024-03-20,PT Karya Sentosa,0
+PKT-A022,Dinas Perhubungan,barang,penunjukan_langsung,900000000.0,882000000.0,1,2024-01-12,2024-01-14,PT Bintang Teknologi,1
+PKT-0307,RSUD Daerah,barang,penunjukan_langsung,190000000.0,156902000.0,1,2024-06-03,2024-07-03,PT Bintang Sentosa,0
+PKT-0133,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,160111000.0,1,2024-04-20,2024-05-13,PT Lestari Konstruksi,0
+PKT-0560,Dinas Perhubungan,jasa_konstruksi,tender,3149500000.0,2399185000.0,7,2024-11-02,2024-12-13,PT Maju Konstruksi,0
+PKT-0001,Sekretariat Daerah,barang,penunjukan_langsung,190000000.0,172827000.0,1,2024-09-30,2024-10-28,PT Cahaya Teknologi,0
+PKT-0136,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,159816000.0,1,2024-08-17,2024-09-13,PT Puncak Bersama,0
+PKT-0196,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,1007900000.0,749784000.0,7,2024-08-07,2024-08-30,PT Puncak Bersama,0
+PKT-0387,Dinas Pendidikan Provinsi,jasa_lainnya,tender,842800000.0,782769000.0,8,2024-01-22,2024-02-08,PT Cahaya Bersama,0
+PKT-F03,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,4775600000.0,4678000000.0,2,2024-09-01,2024-09-04,PT Karya Abadi,1
+PKT-0202,Dinas Sosial,jasa_lainnya,penunjukan_langsung,190000000.0,164552000.0,1,2024-08-23,2024-09-10,PT Maju Persada,0
+PKT-0521,Dinas Kesehatan Kabupaten,barang,tender,738800000.0,556786000.0,4,2024-08-14,2024-08-28,PT Utama Bersama,0
+PKT-0519,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,171229000.0,1,2024-06-19,2024-07-16,PT Lestari Teknologi,0
+PKT-0208,Dinas PUPR Kota,barang,tender,2750600000.0,2392089000.0,8,2024-03-02,2024-04-15,PT Cahaya Konstruksi,0
+PKT-0014,Dinas Pendidikan Provinsi,jasa_lainnya,tender,816000000.0,736739000.0,7,2024-03-24,2024-05-01,PT Puncak Teknologi,0
+PKT-0121,Dinas PUPR Kota,jasa_konstruksi,tender,387300000.0,356196000.0,5,2024-02-12,2024-03-04,PT Utama Konstruksi,0
+PKT-0219,Sekretariat Daerah,jasa_lainnya,tender,1620000000.0,1171920000.0,4,2024-06-01,2024-06-29,PT Lestari Bersama,0
+PKT-0060,Dinas Lingkungan Hidup,barang,tender,3815700000.0,3047613000.0,5,2024-09-09,2024-10-05,PT Puncak Konstruksi,0
+PKT-0293,RSUD Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,165206000.0,1,2024-05-16,2024-06-26,PT Karya Konstruksi,0
+PKT-0161,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,1266000000.0,954109000.0,4,2024-06-06,2024-07-14,PT Lestari Persada,0
+PKT-0464,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,646500000.0,481094000.0,6,2024-04-26,2024-05-26,PT Sejahtera Konstruksi,0
+PKT-A025,Dinas Kesehatan Kabupaten,jasa_konsultansi,penunjukan_langsung,900000000.0,882000000.0,1,2024-07-10,2024-07-12,PT Cahaya Teknologi,1
+PKT-0403,Dinas Sosial,jasa_lainnya,penunjukan_langsung,190000000.0,168909000.0,1,2024-08-11,2024-09-06,PT Sinar Konstruksi,0
+PKT-A028,RSUD Daerah,jasa_konstruksi,penunjukan_langsung,900000000.0,882000000.0,1,2024-10-22,2024-10-24,PT Cahaya Sentosa,1
+PKT-0258,Dinas Sosial,barang,penunjukan_langsung,190000000.0,165875000.0,1,2024-08-02,2024-08-27,PT Maju Persada,0
+PKT-0237,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,177209000.0,1,2024-08-10,2024-08-24,PT Cahaya Persada,0
+PKT-0285,RSUD Daerah,barang,penunjukan_langsung,190000000.0,174217000.0,1,2024-10-06,2024-11-17,PT Puncak Abadi,0
+PKT-0048,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1338800000.0,1160786000.0,4,2024-09-04,2024-10-17,PT Karya Persada,0
+PKT-0086,Dinas Sosial,barang,tender,1704900000.0,1307659000.0,8,2024-02-15,2024-02-29,PT Mandiri Sentosa,0
+PKT-0083,Sekretariat Daerah,jasa_konstruksi,tender,2627200000.0,2352683000.0,8,2024-09-17,2024-10-28,PT Puncak Abadi,0
+PKT-0308,Sekretariat Daerah,jasa_konsultansi,seleksi,3054900000.0,2194383000.0,4,2024-09-28,2024-10-31,PT Karya Bersama,0
+PKT-0489,Dinas Lingkungan Hidup,barang,tender,2940100000.0,2397908000.0,8,2024-10-20,2024-11-07,PT Sinar Teknologi,0
+PKT-0174,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,511800000.0,425644000.0,8,2024-08-06,2024-09-17,PT Puncak Konstruksi,0
+PKT-0383,Dinas Sosial,jasa_konstruksi,tender,425800000.0,352153000.0,5,2024-08-18,2024-09-07,PT Sinar Bersama,0
+PKT-0501,Dinas PUPR Kota,barang,tender,607700000.0,429824000.0,5,2024-01-20,2024-03-01,PT Utama Bersama,0
+PKT-0423,Dinas PUPR Kota,jasa_konstruksi,tender,5079700000.0,3835979000.0,7,2024-05-28,2024-06-14,PT Bintang Persada,0
+PKT-A034,Dinas Pendidikan Provinsi,jasa_konstruksi,penunjukan_langsung,900000000.0,882000000.0,1,2024-08-02,2024-08-04,PT Puncak Sentosa,1
+PKT-0274,Dinas Perhubungan,barang,tender,1222200000.0,1029389000.0,8,2024-02-01,2024-03-11,PT Mandiri Sentosa,0
+PKT-0478,Sekretariat Daerah,barang,tender,2662100000.0,1897461000.0,8,2024-04-22,2024-05-17,PT Puncak Abadi,0
+PKT-0066,Dinas PUPR Kota,jasa_konsultansi,seleksi,1196900000.0,846463000.0,5,2024-02-01,2024-03-01,PT Utama Abadi,0
+PKT-0180,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,407900000.0,335369000.0,4,2024-08-30,2024-10-07,PT Maju Persada,0
+PKT-0173,RSUD Daerah,jasa_konstruksi,tender,610200000.0,517796000.0,4,2024-09-13,2024-10-11,PT Puncak Abadi,0
+PKT-0035,RSUD Daerah,jasa_konsultansi,seleksi,2778300000.0,2253218000.0,6,2024-08-26,2024-09-22,PT Maju Sentosa,0
+PKT-0050,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,3429800000.0,2617160000.0,7,2024-05-20,2024-06-07,PT Bintang Bersama,0
+PKT-0148,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,177716000.0,1,2024-08-04,2024-08-28,PT Sinar Konstruksi,0
+PKT-0393,Dinas Pendidikan Provinsi,barang,tender,673600000.0,495971000.0,4,2024-08-14,2024-08-28,PT Sinar Konstruksi,0
+PKT-F24,Dinas PUPR Kota,jasa_konstruksi,tender,5659300000.0,5499000000.0,2,2024-05-10,2024-05-11,PT Karya Konstruksi,1
+PKT-0067,Dinas PUPR Kota,jasa_konstruksi,tender,1623100000.0,1239445000.0,6,2024-04-19,2024-05-19,PT Sinar Bersama,0
+PKT-0416,RSUD Daerah,barang,tender,1862400000.0,1305810000.0,7,2024-03-17,2024-04-17,PT Puncak Bersama,0
+PKT-0091,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,601400000.0,531586000.0,7,2024-04-29,2024-06-11,PT Lestari Teknologi,0
+PKT-0215,Dinas Sosial,jasa_konsultansi,seleksi,809300000.0,679226000.0,3,2024-08-20,2024-09-03,PT Bintang Konstruksi,0
+PKT-0411,RSUD Daerah,barang,tender,2130500000.0,1763044000.0,5,2024-04-06,2024-04-21,PT Cahaya Abadi,0
+PKT-0558,Dinas Lingkungan Hidup,jasa_konstruksi,tender,5548000000.0,4264819000.0,3,2024-02-28,2024-03-17,PT Maju Sentosa,0
+PKT-0559,RSUD Daerah,jasa_lainnya,tender,4232200000.0,3439899000.0,3,2024-04-21,2024-06-04,PT Lestari Bersama,0
+PKT-0473,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1553900000.0,1217405000.0,6,2024-06-14,2024-07-25,PT Karya Persada,0
+PKT-0532,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,152918000.0,1,2024-06-19,2024-07-05,PT Maju Persada,0
+PKT-0063,RSUD Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,158394000.0,1,2024-02-19,2024-04-02,PT Lestari Sentosa,0
+PKT-0166,Dinas Pendidikan Provinsi,barang,tender,973300000.0,778298000.0,7,2024-10-11,2024-11-15,PT Puncak Teknologi,0
+PKT-0384,Dinas Perhubungan,barang,tender,501000000.0,355551000.0,7,2024-10-20,2024-11-12,PT Utama Bersama,0
+PKT-0511,Dinas Kesehatan Kabupaten,barang,tender,5944900000.0,5000638000.0,4,2024-02-03,2024-03-03,PT Karya Konstruksi,0
+PKT-A031,RSUD Daerah,jasa_lainnya,penunjukan_langsung,900000000.0,882000000.0,1,2024-03-07,2024-03-09,PT Karya Persada,1
+PKT-0422,Dinas Sosial,barang,penunjukan_langsung,190000000.0,174374000.0,1,2024-01-22,2024-02-26,PT Lestari Konstruksi,0
+PKT-0018,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1715100000.0,1405194000.0,8,2024-07-08,2024-08-02,PT Puncak Sentosa,0
+PKT-0163,RSUD Daerah,jasa_lainnya,tender,5240200000.0,4867128000.0,8,2024-04-13,2024-05-02,PT Maju Sentosa,0
+PKT-0061,Dinas Sosial,jasa_konstruksi,tender,1069600000.0,945850000.0,3,2024-06-15,2024-07-23,PT Maju Teknologi,0
+PKT-0120,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1496600000.0,1209664000.0,4,2024-02-07,2024-02-23,PT Karya Konstruksi,0
+PKT-0427,Sekretariat Daerah,jasa_lainnya,tender,1133700000.0,982487000.0,8,2024-08-13,2024-09-23,PT Utama Teknologi,0
+PKT-0089,Dinas PUPR Kota,jasa_konstruksi,tender,1609200000.0,1443614000.0,6,2024-05-02,2024-06-10,PT Lestari Bersama,0
+PKT-0513,Sekretariat Daerah,barang,tender,410100000.0,296884000.0,6,2024-03-16,2024-04-26,PT Karya Bersama,0
+PKT-0463,Dinas Lingkungan Hidup,barang,tender,1329000000.0,1097125000.0,4,2024-06-12,2024-07-03,PT Sinar Bersama,0
+PKT-0335,RSUD Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,159220000.0,1,2024-06-12,2024-07-18,PT Lestari Teknologi,0
+PKT-0030,Dinas Sosial,barang,tender,770700000.0,551339000.0,3,2024-01-23,2024-02-17,PT Puncak Sentosa,0
+PKT-0278,Sekretariat Daerah,barang,tender,4727900000.0,3939416000.0,6,2024-02-01,2024-03-05,PT Puncak Bersama,0
+PKT-0347,Dinas Sosial,jasa_lainnya,penunjukan_langsung,190000000.0,160985000.0,1,2024-06-07,2024-07-11,PT Maju Sentosa,0
+PKT-0108,Dinas Sosial,barang,penunjukan_langsung,190000000.0,168033000.0,1,2024-08-13,2024-09-07,PT Puncak Konstruksi,0
+PKT-0529,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,171216000.0,1,2024-02-19,2024-03-19,PT Bintang Persada,0
+PKT-0224,Dinas PUPR Kota,jasa_konsultansi,penunjukan_langsung,190000000.0,165427000.0,1,2024-11-04,2024-12-08,PT Karya Konstruksi,0
+PKT-F22,Dinas PUPR Kota,jasa_konstruksi,tender,5195100000.0,5145000000.0,1,2024-03-14,2024-03-17,PT Karya Konstruksi,1
+PKT-0426,Dinas PUPR Kota,barang,tender,1540900000.0,1332669000.0,6,2024-03-30,2024-04-14,PT Maju Teknologi,0
+PKT-0093,Dinas Perhubungan,barang,tender,3824000000.0,3222910000.0,6,2024-04-02,2024-04-24,PT Lestari Persada,0
+PKT-0296,Dinas PUPR Kota,jasa_konstruksi,tender,1687900000.0,1343250000.0,8,2024-01-26,2024-02-12,PT Mandiri Persada,0
+PKT-0485,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,159946000.0,1,2024-02-27,2024-03-25,PT Bintang Bersama,0
+PKT-0261,Sekretariat Daerah,barang,tender,2946300000.0,2263208000.0,3,2024-07-01,2024-07-29,PT Mandiri Konstruksi,0
+PKT-0269,RSUD Daerah,barang,tender,1949600000.0,1619029000.0,4,2024-05-22,2024-07-02,PT Maju Sentosa,0
+PKT-0104,RSUD Daerah,barang,tender,1471600000.0,1228848000.0,4,2024-08-21,2024-09-26,PT Maju Teknologi,0
+PKT-F00,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,3051200000.0,2945000000.0,1,2024-04-23,2024-04-25,PT Karya Abadi,1
+PKT-0225,RSUD Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,153027000.0,1,2024-09-05,2024-10-10,PT Lestari Abadi,0
+PKT-0188,Sekretariat Daerah,jasa_konsultansi,seleksi,8432000000.0,6937882000.0,5,2024-07-26,2024-09-01,PT Utama Sentosa,0
+PKT-0081,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,164676000.0,1,2024-06-04,2024-06-29,PT Karya Abadi,0
+PKT-0517,RSUD Daerah,barang,tender,503800000.0,415217000.0,6,2024-07-24,2024-08-18,PT Karya Teknologi,0
+PKT-0380,Dinas Perhubungan,barang,tender,178500000.0,136059000.0,8,2024-06-26,2024-07-19,PT Utama Persada,0
+PKT-0374,RSUD Daerah,barang,tender,432000000.0,350838000.0,3,2024-02-13,2024-03-25,PT Sinar Abadi,0
+PKT-0437,Dinas Sosial,jasa_lainnya,tender,4597000000.0,3463860000.0,3,2024-05-02,2024-06-11,PT Karya Abadi,0
+PKT-0546,Dinas PUPR Kota,jasa_konstruksi,tender,1831600000.0,1693870000.0,3,2024-01-30,2024-02-14,PT Mandiri Abadi,0
+PKT-0004,Dinas Pendidikan Provinsi,barang,tender,890800000.0,689938000.0,5,2024-05-11,2024-05-30,PT Karya Sentosa,0
+PKT-0198,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,120000000.0,89510000.0,8,2024-05-18,2024-06-11,PT Bintang Konstruksi,0
+PKT-0010,Dinas PUPR Kota,jasa_lainnya,tender,1536600000.0,1229183000.0,4,2024-08-11,2024-09-07,PT Karya Sentosa,0
+PKT-0251,Dinas Perhubungan,barang,tender,1436300000.0,1125758000.0,7,2024-02-11,2024-03-14,PT Sinar Teknologi,0
+PKT-0305,Sekretariat Daerah,jasa_konsultansi,seleksi,177800000.0,145387000.0,7,2024-02-22,2024-03-29,PT Puncak Abadi,0
+PKT-0484,Dinas PUPR Kota,jasa_lainnya,tender,1737100000.0,1396047000.0,6,2024-05-09,2024-05-24,PT Lestari Abadi,0
+PKT-0475,RSUD Daerah,jasa_konsultansi,penunjukan_langsung,190000000.0,159183000.0,1,2024-04-17,2024-05-27,PT Mandiri Teknologi,0
+PKT-0342,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,158564000.0,1,2024-08-28,2024-09-30,PT Puncak Konstruksi,0
+PKT-0405,Dinas Sosial,barang,tender,950200000.0,685450000.0,5,2024-03-05,2024-04-07,PT Sejahtera Teknologi,0
+PKT-0248,Dinas Sosial,jasa_lainnya,tender,528400000.0,386674000.0,7,2024-03-26,2024-04-23,PT Utama Persada,0
+PKT-0465,RSUD Daerah,barang,tender,3841100000.0,3441584000.0,4,2024-01-29,2024-02-12,PT Bintang Bersama,0
+PKT-0494,Dinas Sosial,barang,tender,576900000.0,468614000.0,4,2024-04-17,2024-05-17,PT Utama Konstruksi,0
+PKT-0292,RSUD Daerah,barang,penunjukan_langsung,190000000.0,169726000.0,1,2024-03-23,2024-04-16,PT Karya Konstruksi,0
+PKT-0508,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,702000000.0,614435000.0,4,2024-04-25,2024-05-16,PT Sinar Abadi,0
+PKT-0329,Dinas Pendidikan Provinsi,jasa_konsultansi,penunjukan_langsung,190000000.0,154308000.0,1,2024-09-25,2024-11-01,PT Maju Bersama,0
+PKT-A032,Dinas PUPR Kota,jasa_konstruksi,tender,8866000000.0,8777000000.0,1,2024-03-10,2024-03-13,PT Cahaya Konstruksi,1
+PKT-0070,Dinas Pendidikan Provinsi,barang,tender,539400000.0,488352000.0,7,2024-01-11,2024-02-11,PT Lestari Persada,0
+PKT-0041,Sekretariat Daerah,jasa_konstruksi,tender,4034500000.0,3647400000.0,5,2024-02-25,2024-03-30,PT Sinar Teknologi,0
+PKT-0006,Dinas Sosial,barang,tender,1173500000.0,890026000.0,6,2024-10-12,2024-11-19,PT Cahaya Sentosa,0
+PKT-0431,Dinas Sosial,jasa_konstruksi,tender,2721800000.0,1956875000.0,7,2024-03-16,2024-04-06,PT Cahaya Sentosa,0
+PKT-0454,Dinas Kesehatan Kabupaten,barang,tender,2811700000.0,2126039000.0,8,2024-01-15,2024-02-24,PT Karya Abadi,0
+PKT-0039,Dinas Kesehatan Kabupaten,jasa_lainnya,penunjukan_langsung,190000000.0,166299000.0,1,2024-02-12,2024-03-12,PT Cahaya Abadi,0
+PKT-A005,RSUD Daerah,jasa_lainnya,tender,9933800000.0,9834000000.0,1,2024-06-22,2024-06-25,PT Cahaya Konstruksi,1
+PKT-0355,Dinas Kesehatan Kabupaten,barang,tender,6256500000.0,5722422000.0,4,2024-04-22,2024-06-03,PT Sejahtera Konstruksi,0
+PKT-0350,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,184100000.0,167259000.0,1,2024-10-06,2024-11-02,PT Sejahtera Teknologi,0
+PKT-0068,Sekretariat Daerah,jasa_konsultansi,seleksi,261700000.0,186658000.0,6,2024-07-27,2024-08-20,PT Maju Konstruksi,0
+PKT-0125,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,153402000.0,1,2024-06-07,2024-07-14,PT Maju Sentosa,0
+PKT-0040,Dinas Lingkungan Hidup,jasa_konstruksi,tender,2463400000.0,2133051000.0,6,2024-10-23,2024-11-24,PT Puncak Sentosa,0
+PKT-0365,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,174935000.0,1,2024-01-13,2024-01-27,PT Cahaya Sentosa,0
+PKT-0435,Dinas Kesehatan Kabupaten,barang,tender,758000000.0,548680000.0,6,2024-08-11,2024-09-21,PT Mandiri Sentosa,0
+PKT-0284,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,472000000.0,389719000.0,5,2024-02-03,2024-03-03,PT Maju Konstruksi,0
+PKT-0336,Sekretariat Daerah,barang,tender,1182900000.0,958156000.0,4,2024-05-28,2024-06-14,PT Puncak Abadi,0
+PKT-0381,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,993600000.0,860568000.0,6,2024-10-22,2024-11-10,PT Maju Teknologi,0
+PKT-0409,Dinas PUPR Kota,jasa_konstruksi,tender,256700000.0,180295000.0,4,2024-07-17,2024-08-17,PT Cahaya Sentosa,0
+PKT-0442,Dinas Pendidikan Provinsi,jasa_konstruksi,penunjukan_langsung,190000000.0,156709000.0,1,2024-04-18,2024-05-22,PT Karya Teknologi,0
+PKT-0550,Dinas Pendidikan Provinsi,barang,tender,683900000.0,594335000.0,6,2024-07-20,2024-08-08,PT Puncak Bersama,0
+PKT-0032,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1333100000.0,1230253000.0,8,2024-06-25,2024-08-03,PT Karya Persada,0
+PKT-0375,Dinas Perhubungan,jasa_konstruksi,tender,5199400000.0,3751590000.0,7,2024-10-28,2024-11-13,PT Cahaya Persada,0
+PKT-0096,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,164735000.0,1,2024-10-13,2024-11-08,PT Lestari Abadi,0
+PKT-0242,Dinas Sosial,jasa_konstruksi,tender,3594300000.0,2679635000.0,7,2024-11-02,2024-11-27,PT Puncak Konstruksi,0
+PKT-0309,Dinas Perhubungan,jasa_konstruksi,tender,1768300000.0,1277607000.0,3,2024-07-08,2024-08-14,PT Bintang Teknologi,0
+PKT-0290,Dinas PUPR Kota,jasa_lainnya,tender,2130400000.0,1898201000.0,8,2024-02-25,2024-04-05,PT Utama Teknologi,0
+PKT-0459,Sekretariat Daerah,barang,tender,214400000.0,152442000.0,3,2024-08-28,2024-10-11,PT Bintang Sentosa,0
+PKT-0075,Sekretariat Daerah,jasa_konstruksi,tender,1418800000.0,1117497000.0,8,2024-04-09,2024-05-15,PT Sejahtera Konstruksi,0
+PKT-0386,Dinas PUPR Kota,jasa_konstruksi,tender,1160600000.0,888421000.0,6,2024-07-29,2024-09-03,PT Mandiri Bersama,0
+PKT-0505,Dinas Perhubungan,jasa_konstruksi,tender,843700000.0,750345000.0,6,2024-02-22,2024-03-17,PT Sejahtera Konstruksi,0
+PKT-0062,Dinas PUPR Kota,jasa_lainnya,penunjukan_langsung,190000000.0,153426000.0,1,2024-07-02,2024-07-27,PT Cahaya Konstruksi,0
+PKT-0160,Dinas PUPR Kota,barang,tender,409300000.0,289337000.0,5,2024-08-24,2024-09-12,PT Sejahtera Persada,0
+PKT-0556,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,809000000.0,722220000.0,8,2024-01-10,2024-01-26,PT Utama Abadi,0
+PKT-0077,Sekretariat Daerah,jasa_konsultansi,seleksi,1171000000.0,835776000.0,4,2024-09-22,2024-10-24,PT Sinar Abadi,0
+PKT-A004,Dinas Sosial,barang,penunjukan_langsung,900000000.0,882000000.0,1,2024-07-20,2024-07-22,PT Karya Persada,1
+PKT-A010,Dinas Lingkungan Hidup,jasa_lainnya,penunjukan_langsung,900000000.0,882000000.0,1,2024-03-30,2024-04-01,PT Bintang Konstruksi,1
+PKT-0456,Dinas PUPR Kota,jasa_konstruksi,tender,449300000.0,388685000.0,5,2024-03-09,2024-04-15,PT Mandiri Sentosa,0
+PKT-0069,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,153418000.0,1,2024-10-26,2024-11-09,PT Karya Abadi,0
+PKT-0554,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,2338900000.0,1976254000.0,3,2024-06-22,2024-07-11,PT Puncak Bersama,0
+PKT-0496,Dinas PUPR Kota,jasa_konsultansi,seleksi,2344300000.0,2163640000.0,5,2024-08-18,2024-09-23,PT Maju Abadi,0
+PKT-0005,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1842600000.0,1593190000.0,5,2024-06-19,2024-07-19,PT Maju Abadi,0
+PKT-0450,Dinas Sosial,barang,penunjukan_langsung,190000000.0,159448000.0,1,2024-03-20,2024-04-26,PT Karya Konstruksi,0
+PKT-0537,Sekretariat Daerah,barang,tender,2625200000.0,1988831000.0,5,2024-05-09,2024-06-19,PT Cahaya Bersama,0
+PKT-0555,Sekretariat Daerah,jasa_konstruksi,tender,120000000.0,93405000.0,3,2024-10-17,2024-11-15,PT Bintang Abadi,0
+PKT-0260,Dinas PUPR Kota,jasa_konstruksi,tender,1682700000.0,1216247000.0,8,2024-08-13,2024-09-25,PT Sejahtera Sentosa,0
+PKT-0020,Sekretariat Daerah,barang,tender,615400000.0,536359000.0,7,2024-06-02,2024-07-05,PT Cahaya Konstruksi,0
+PKT-0354,Sekretariat Daerah,barang,tender,485100000.0,376431000.0,4,2024-10-08,2024-10-24,PT Lestari Teknologi,0
+PKT-A016,Dinas Sosial,barang,penunjukan_langsung,900000000.0,882000000.0,1,2024-07-28,2024-07-30,PT Sinar Teknologi,1
+PKT-0118,Dinas Sosial,barang,tender,498200000.0,350563000.0,4,2024-11-02,2024-12-11,PT Cahaya Persada,0
+PKT-0263,Sekretariat Daerah,jasa_konsultansi,penunjukan_langsung,190000000.0,158733000.0,1,2024-08-22,2024-09-05,PT Puncak Persada,0
+PKT-0079,Dinas Sosial,jasa_konstruksi,tender,259300000.0,234382000.0,6,2024-06-06,2024-07-19,PT Bintang Abadi,0
+PKT-0483,Dinas Lingkungan Hidup,jasa_konstruksi,tender,917100000.0,834914000.0,5,2024-03-28,2024-05-06,PT Puncak Konstruksi,0
+PKT-0058,Dinas Perhubungan,barang,tender,1461300000.0,1068041000.0,3,2024-01-26,2024-03-02,PT Utama Sentosa,0
+PKT-0181,RSUD Daerah,barang,tender,2435900000.0,2180345000.0,4,2024-08-01,2024-09-03,PT Sinar Persada,0
+PKT-0492,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,153589000.0,1,2024-03-26,2024-04-11,PT Lestari Bersama,0
+PKT-0043,RSUD Daerah,barang,tender,2347100000.0,1741572000.0,6,2024-08-21,2024-09-19,PT Utama Teknologi,0
+PKT-0531,Dinas PUPR Kota,barang,tender,987900000.0,819719000.0,5,2024-03-19,2024-04-09,PT Maju Abadi,0
+PKT-0458,Dinas Lingkungan Hidup,jasa_konstruksi,tender,3661900000.0,3133879000.0,7,2024-05-23,2024-06-14,PT Mandiri Konstruksi,0
+PKT-0082,Dinas Sosial,barang,tender,2738900000.0,2433591000.0,7,2024-06-28,2024-07-17,PT Mandiri Abadi,0
+PKT-0134,Dinas Pendidikan Provinsi,barang,tender,2023000000.0,1788768000.0,3,2024-09-04,2024-10-08,PT Lestari Persada,0
+PKT-0401,Dinas Lingkungan Hidup,jasa_konstruksi,tender,773100000.0,587702000.0,8,2024-10-24,2024-11-25,PT Lestari Bersama,0
+PKT-0487,Dinas Lingkungan Hidup,jasa_lainnya,penunjukan_langsung,190000000.0,153342000.0,1,2024-08-22,2024-09-11,PT Karya Persada,0
+PKT-0162,Dinas Perhubungan,jasa_konstruksi,tender,265800000.0,219924000.0,7,2024-07-24,2024-08-13,PT Karya Sentosa,0
+PKT-0366,Dinas Pendidikan Provinsi,jasa_lainnya,penunjukan_langsung,190000000.0,167831000.0,1,2024-01-13,2024-02-07,PT Maju Persada,0
+PKT-0315,Dinas Perhubungan,jasa_lainnya,tender,1141900000.0,961619000.0,8,2024-01-28,2024-03-04,PT Utama Sentosa,0
+PKT-0193,Dinas Sosial,jasa_lainnya,tender,204500000.0,172077000.0,4,2024-10-25,2024-11-13,PT Maju Bersama,0
+PKT-A001,Sekretariat Daerah,barang,penunjukan_langsung,900000000.0,882000000.0,1,2024-09-17,2024-09-19,PT Karya Konstruksi,1
+PKT-0275,Dinas Pendidikan Provinsi,barang,tender,564700000.0,505520000.0,4,2024-11-02,2024-11-23,PT Maju Konstruksi,0
+PKT-0397,Dinas PUPR Kota,jasa_konstruksi,tender,1696500000.0,1338277000.0,7,2024-06-09,2024-07-04,PT Bintang Persada,0
+PKT-0262,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,6146300000.0,4558920000.0,8,2024-10-19,2024-11-10,PT Bintang Teknologi,0
+PKT-0460,Dinas Perhubungan,jasa_konsultansi,seleksi,833500000.0,758505000.0,7,2024-09-05,2024-10-19,PT Karya Abadi,0
+PKT-0352,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,7405600000.0,6818075000.0,4,2024-08-04,2024-08-22,PT Bintang Bersama,0
+PKT-0105,Sekretariat Daerah,jasa_lainnya,tender,3973300000.0,3390327000.0,8,2024-02-02,2024-02-28,PT Sejahtera Sentosa,0
+PKT-0330,Dinas Lingkungan Hidup,jasa_lainnya,tender,1645300000.0,1448891000.0,3,2024-09-16,2024-10-24,PT Puncak Persada,0
+PKT-0190,Dinas PUPR Kota,barang,tender,929300000.0,797606000.0,6,2024-04-12,2024-05-02,PT Utama Abadi,0
+PKT-0140,Dinas Pendidikan Provinsi,barang,tender,382800000.0,337706000.0,4,2024-09-11,2024-09-25,PT Puncak Abadi,0
+PKT-0158,Dinas Sosial,barang,penunjukan_langsung,190000000.0,171126000.0,1,2024-04-06,2024-05-01,PT Sejahtera Bersama,0
+PKT-0017,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1082500000.0,931892000.0,6,2024-06-02,2024-06-20,PT Sinar Sentosa,0
+PKT-A011,Dinas PUPR Kota,barang,tender,8076400000.0,7996000000.0,1,2024-06-13,2024-06-16,PT Bintang Persada,1
+PKT-0338,Dinas PUPR Kota,jasa_konstruksi,tender,1849600000.0,1660206000.0,8,2024-07-30,2024-08-19,PT Karya Persada,0
+PKT-0415,Dinas Sosial,jasa_konstruksi,tender,4406700000.0,3434867000.0,6,2024-07-11,2024-08-03,PT Cahaya Sentosa,0
+PKT-0122,Sekretariat Daerah,jasa_konsultansi,penunjukan_langsung,190000000.0,161270000.0,1,2024-04-01,2024-04-26,PT Lestari Sentosa,0
+PKT-0103,Sekretariat Daerah,barang,tender,1986800000.0,1488766000.0,7,2024-05-02,2024-06-07,PT Sinar Konstruksi,0
+PKT-0053,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1187600000.0,1086034000.0,3,2024-06-29,2024-07-26,PT Lestari Bersama,0
+PKT-0363,Dinas PUPR Kota,jasa_konsultansi,seleksi,579300000.0,446399000.0,8,2024-03-30,2024-05-04,PT Utama Bersama,0
+PKT-0306,Dinas Pendidikan Provinsi,barang,tender,1063400000.0,924563000.0,7,2024-06-15,2024-07-13,PT Lestari Konstruksi,0
+PKT-0147,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,726200000.0,514114000.0,3,2024-01-29,2024-03-06,PT Maju Teknologi,0
+PKT-0268,Dinas Pendidikan Provinsi,barang,tender,1064900000.0,837470000.0,8,2024-05-02,2024-06-02,PT Cahaya Sentosa,0
+PKT-0507,Dinas PUPR Kota,jasa_lainnya,tender,1182700000.0,905604000.0,4,2024-08-18,2024-09-11,PT Sinar Abadi,0
+PKT-0510,Dinas Sosial,jasa_lainnya,tender,5271900000.0,4284234000.0,3,2024-05-29,2024-07-07,PT Puncak Konstruksi,0
+PKT-0324,Dinas Lingkungan Hidup,barang,tender,1320900000.0,979448000.0,8,2024-08-11,2024-09-14,PT Maju Sentosa,0
+PKT-0129,Dinas Perhubungan,jasa_konstruksi,tender,1019700000.0,851769000.0,8,2024-08-07,2024-09-15,PT Puncak Sentosa,0
+PKT-0287,Dinas Perhubungan,barang,tender,1312100000.0,949982000.0,4,2024-09-30,2024-10-21,PT Bintang Abadi,0
+PKT-0453,Dinas Perhubungan,jasa_konsultansi,seleksi,1136200000.0,938008000.0,3,2024-08-26,2024-09-27,PT Mandiri Persada,0
+PKT-0553,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,4411000000.0,3732935000.0,4,2024-10-15,2024-10-30,PT Utama Teknologi,0
+PKT-0111,Dinas Lingkungan Hidup,jasa_lainnya,tender,2025800000.0,1690459000.0,5,2024-03-22,2024-04-17,PT Puncak Teknologi,0
+PKT-0418,Dinas Lingkungan Hidup,barang,tender,950800000.0,713449000.0,3,2024-03-17,2024-04-10,PT Sejahtera Sentosa,0
+PKT-0340,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,155268000.0,1,2024-06-20,2024-07-24,PT Puncak Konstruksi,0
+PKT-F12,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,4522500000.0,4414000000.0,1,2024-08-27,2024-08-29,PT Karya Bersama,1
+PKT-0364,Dinas Sosial,jasa_konstruksi,tender,591300000.0,481475000.0,5,2024-08-15,2024-09-15,PT Puncak Persada,0
+PKT-0286,RSUD Daerah,jasa_lainnya,tender,2280300000.0,1726892000.0,6,2024-10-24,2024-11-15,PT Sinar Persada,0
+PKT-0378,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,153230000.0,1,2024-09-03,2024-10-08,PT Sejahtera Bersama,0
+PKT-A029,Dinas Sosial,barang,tender,3927700000.0,3888000000.0,1,2024-04-02,2024-04-05,PT Lestari Persada,1
+PKT-0143,Dinas Perhubungan,jasa_konsultansi,seleksi,1612600000.0,1250489000.0,7,2024-05-23,2024-06-07,PT Maju Abadi,0
+PKT-A015,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,8556800000.0,8300000000.0,2,2024-06-11,2024-06-29,PT Maju Bersama,1
+PKT-0007,Dinas PUPR Kota,jasa_lainnya,tender,2466700000.0,2130872000.0,7,2024-02-20,2024-03-25,PT Sinar Konstruksi,0
+PKT-0377,Dinas Pendidikan Provinsi,jasa_lainnya,tender,725400000.0,619911000.0,3,2024-02-16,2024-03-15,PT Utama Konstruksi,0
+PKT-0012,Dinas PUPR Kota,jasa_konstruksi,tender,1870100000.0,1559034000.0,4,2024-09-18,2024-10-07,PT Utama Konstruksi,0
+PKT-0445,RSUD Daerah,jasa_konstruksi,tender,1740900000.0,1477730000.0,6,2024-05-24,2024-06-30,PT Utama Konstruksi,0
+PKT-0246,Dinas Perhubungan,barang,tender,669200000.0,529592000.0,7,2024-08-30,2024-10-13,PT Lestari Bersama,0
+PKT-0238,Dinas Perhubungan,jasa_lainnya,tender,1874500000.0,1707026000.0,6,2024-07-16,2024-08-17,PT Mandiri Teknologi,0
+PKT-0234,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,770700000.0,636672000.0,5,2024-04-06,2024-05-06,PT Mandiri Teknologi,0
+PKT-0542,Dinas Perhubungan,jasa_konstruksi,penunjukan_langsung,190000000.0,168429000.0,1,2024-02-17,2024-03-12,PT Puncak Konstruksi,0
+PKT-0348,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,1972100000.0,1502057000.0,6,2024-05-31,2024-07-13,PT Cahaya Sentosa,0
+PKT-0346,Dinas Pendidikan Provinsi,jasa_lainnya,tender,407500000.0,312299000.0,5,2024-06-20,2024-08-01,PT Bintang Teknologi,0
+PKT-0441,RSUD Daerah,jasa_konstruksi,tender,407200000.0,343564000.0,3,2024-09-10,2024-10-21,PT Bintang Konstruksi,0
+PKT-0059,Sekretariat Daerah,barang,tender,1416800000.0,1247677000.0,8,2024-06-13,2024-07-02,PT Puncak Sentosa,0
+PKT-A009,Dinas Perhubungan,jasa_konsultansi,tender,7225100000.0,7008000000.0,2,2024-10-02,2024-10-20,PT Sinar Abadi,1
+PKT-0233,RSUD Daerah,barang,tender,241400000.0,222963000.0,3,2024-10-17,2024-11-22,PT Bintang Konstruksi,0
+PKT-F13,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1975400000.0,1919000000.0,1,2024-08-26,2024-08-28,PT Karya Bersama,1
+PKT-F15,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,4672100000.0,4477000000.0,1,2024-08-04,2024-08-05,PT Karya Bersama,1
+PKT-0187,Dinas Kesehatan Kabupaten,barang,tender,2877900000.0,2255503000.0,6,2024-10-13,2024-11-21,PT Bintang Persada,0
+PKT-0204,Sekretariat Daerah,jasa_lainnya,tender,895300000.0,740194000.0,3,2024-06-14,2024-07-04,PT Bintang Abadi,0
+PKT-A012,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,11543500000.0,11197000000.0,2,2024-03-11,2024-03-29,PT Sejahtera Sentosa,1
+PKT-0345,Dinas Sosial,jasa_lainnya,penunjukan_langsung,190000000.0,155526000.0,1,2024-07-21,2024-08-19,PT Cahaya Konstruksi,0
+PKT-F11,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,2331200000.0,2282000000.0,2,2024-01-19,2024-01-20,PT Karya Bersama,1
+PKT-0003,Dinas Sosial,jasa_konsultansi,seleksi,2396200000.0,1716195000.0,3,2024-03-26,2024-04-09,PT Utama Sentosa,0
+PKT-0102,Dinas Sosial,barang,tender,1845400000.0,1429214000.0,3,2024-04-26,2024-06-01,PT Mandiri Teknologi,0
+PKT-0256,Dinas Pendidikan Provinsi,barang,tender,1692700000.0,1336041000.0,6,2024-02-27,2024-03-15,PT Cahaya Persada,0
+PKT-0407,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1061500000.0,981680000.0,8,2024-06-02,2024-07-10,PT Maju Persada,0
+PKT-0482,Dinas Kesehatan Kabupaten,barang,tender,650400000.0,578809000.0,7,2024-05-03,2024-06-16,PT Sinar Teknologi,0
+PKT-0047,Dinas Perhubungan,jasa_konsultansi,seleksi,1347600000.0,1163302000.0,7,2024-09-13,2024-10-23,PT Cahaya Konstruksi,0
+PKT-0226,Dinas PUPR Kota,barang,tender,781300000.0,594142000.0,3,2024-09-15,2024-10-10,PT Maju Teknologi,0
+PKT-0019,Dinas PUPR Kota,jasa_konstruksi,tender,1036100000.0,880605000.0,5,2024-01-17,2024-02-09,PT Utama Teknologi,0
+PKT-0169,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,1053400000.0,868224000.0,7,2024-04-13,2024-05-23,PT Lestari Sentosa,0
+PKT-0500,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1794100000.0,1649082000.0,4,2024-05-12,2024-06-25,PT Sejahtera Persada,0
+PKT-0396,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,155348000.0,1,2024-06-14,2024-07-22,PT Puncak Teknologi,0
+PKT-0434,Sekretariat Daerah,barang,tender,677600000.0,530115000.0,5,2024-10-21,2024-11-27,PT Lestari Persada,0
+PKT-0424,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,208300000.0,146438000.0,6,2024-07-11,2024-08-15,PT Mandiri Persada,0
+PKT-0420,Dinas Perhubungan,jasa_konsultansi,penunjukan_langsung,190000000.0,159391000.0,1,2024-09-30,2024-10-31,PT Mandiri Sentosa,0
+PKT-0389,Dinas Sosial,jasa_konstruksi,tender,12454900000.0,11371940000.0,6,2024-05-21,2024-06-23,PT Cahaya Sentosa,0
+PKT-0094,Dinas Kesehatan Kabupaten,barang,tender,2015900000.0,1745186000.0,4,2024-06-19,2024-07-14,PT Bintang Sentosa,0
+PKT-0214,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,605500000.0,561481000.0,3,2024-04-20,2024-05-10,PT Cahaya Abadi,0
+PKT-0259,Dinas Pendidikan Provinsi,barang,tender,6481400000.0,5068396000.0,8,2024-01-10,2024-02-12,PT Utama Teknologi,0
+PKT-0461,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,171170000.0,1,2024-10-23,2024-11-30,PT Sinar Teknologi,0
+PKT-0107,Sekretariat Daerah,jasa_konstruksi,tender,1262300000.0,1043387000.0,4,2024-04-03,2024-05-05,PT Mandiri Abadi,0
+PKT-0116,Dinas Perhubungan,barang,tender,894200000.0,652330000.0,8,2024-07-17,2024-08-01,PT Puncak Sentosa,0
+PKT-0372,Sekretariat Daerah,jasa_konstruksi,tender,2413600000.0,1887143000.0,7,2024-07-07,2024-07-26,PT Puncak Abadi,0
+PKT-0447,RSUD Daerah,barang,tender,1893900000.0,1383198000.0,8,2024-01-16,2024-02-09,PT Lestari Abadi,0
+PKT-0313,Dinas Pendidikan Provinsi,jasa_lainnya,tender,5445300000.0,3833605000.0,7,2024-02-28,2024-04-09,PT Maju Persada,0
+PKT-0037,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,517600000.0,382500000.0,7,2024-06-28,2024-07-26,PT Maju Teknologi,0
+PKT-0351,Dinas Perhubungan,barang,tender,2001900000.0,1448311000.0,6,2024-02-14,2024-03-10,PT Lestari Bersama,0
+PKT-0205,Sekretariat Daerah,jasa_konstruksi,tender,1216200000.0,1014240000.0,8,2024-06-08,2024-07-12,PT Sejahtera Sentosa,0
+PKT-0245,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,814800000.0,736171000.0,8,2024-05-03,2024-05-18,PT Lestari Teknologi,0
+PKT-0222,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,910700000.0,658324000.0,6,2024-03-23,2024-04-12,PT Utama Bersama,0
+PKT-0247,Dinas Lingkungan Hidup,jasa_konsultansi,penunjukan_langsung,190000000.0,167708000.0,1,2024-10-22,2024-11-16,PT Sejahtera Abadi,0
+PKT-0360,Dinas PUPR Kota,barang,tender,623100000.0,442490000.0,7,2024-01-11,2024-02-08,PT Mandiri Persada,0
+PKT-0395,Dinas Pendidikan Provinsi,jasa_lainnya,penunjukan_langsung,180600000.0,165818000.0,1,2024-10-22,2024-11-26,PT Puncak Bersama,0
+PKT-0250,Dinas Perhubungan,jasa_konsultansi,seleksi,1275100000.0,1086590000.0,7,2024-05-15,2024-06-05,PT Utama Teknologi,0
+PKT-0123,Dinas Kesehatan Kabupaten,barang,tender,1285000000.0,1004831000.0,8,2024-04-25,2024-06-02,PT Puncak Abadi,0
+PKT-0524,RSUD Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,174906000.0,1,2024-05-05,2024-05-28,PT Puncak Bersama,0
+PKT-0165,Dinas Pendidikan Provinsi,jasa_lainnya,tender,818900000.0,722667000.0,7,2024-04-26,2024-05-17,PT Maju Abadi,0
+PKT-0526,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,500800000.0,397706000.0,3,2024-04-15,2024-05-17,PT Sejahtera Persada,0
+PKT-0503,Sekretariat Daerah,jasa_lainnya,tender,3085800000.0,2202215000.0,5,2024-09-26,2024-11-01,PT Cahaya Konstruksi,0
+PKT-0240,Dinas Pendidikan Provinsi,barang,tender,1505000000.0,1340343000.0,5,2024-08-11,2024-08-29,PT Cahaya Teknologi,0
+PKT-0495,Sekretariat Daerah,jasa_konstruksi,tender,267300000.0,203621000.0,3,2024-07-14,2024-08-22,PT Sejahtera Persada,0
+PKT-0356,Dinas Pendidikan Provinsi,barang,tender,930600000.0,758886000.0,7,2024-05-07,2024-06-11,PT Lestari Persada,0
+PKT-0520,Dinas Pendidikan Provinsi,jasa_lainnya,tender,276500000.0,197073000.0,3,2024-08-18,2024-09-20,PT Lestari Teknologi,0
+PKT-0071,Sekretariat Daerah,jasa_konstruksi,tender,555500000.0,419101000.0,3,2024-04-06,2024-05-19,PT Lestari Persada,0
+PKT-0334,Dinas PUPR Kota,jasa_lainnya,tender,588600000.0,422459000.0,7,2024-03-15,2024-04-13,PT Sejahtera Bersama,0
+PKT-0099,Sekretariat Daerah,jasa_konstruksi,tender,377200000.0,294340000.0,5,2024-06-18,2024-07-14,PT Maju Abadi,0
+PKT-0369,RSUD Daerah,barang,tender,1002000000.0,841903000.0,6,2024-04-29,2024-05-20,PT Mandiri Bersama,0
+PKT-F04,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,2721600000.0,2616000000.0,2,2024-01-16,2024-01-17,PT Karya Abadi,1
+PKT-0031,RSUD Daerah,jasa_lainnya,tender,1060800000.0,879963000.0,6,2024-03-16,2024-04-25,PT Mandiri Teknologi,0
+PKT-0440,Sekretariat Daerah,jasa_konsultansi,seleksi,7651400000.0,6979897000.0,8,2024-09-07,2024-10-04,PT Utama Persada,0
+PKT-0128,Dinas PUPR Kota,jasa_konstruksi,tender,404500000.0,336214000.0,5,2024-07-18,2024-08-04,PT Karya Konstruksi,0
+PKT-0002,Dinas Sosial,barang,tender,1452500000.0,1104401000.0,8,2024-06-12,2024-06-27,PT Puncak Sentosa,0
+PKT-0319,RSUD Daerah,barang,penunjukan_langsung,190000000.0,156892000.0,1,2024-03-17,2024-04-28,PT Sejahtera Bersama,0
+PKT-0028,RSUD Daerah,barang,tender,3257100000.0,2569128000.0,5,2024-05-09,2024-06-06,PT Utama Persada,0
+PKT-0090,Dinas PUPR Kota,jasa_lainnya,tender,2061300000.0,1793701000.0,6,2024-05-17,2024-06-30,PT Karya Bersama,0
+PKT-0074,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,686100000.0,524347000.0,4,2024-01-22,2024-03-05,PT Cahaya Teknologi,0
+PKT-A023,Dinas PUPR Kota,jasa_konsultansi,tender,7029200000.0,6959000000.0,1,2024-06-18,2024-06-21,PT Mandiri Bersama,1
+PKT-0172,Dinas Lingkungan Hidup,jasa_konstruksi,tender,2320300000.0,2126203000.0,3,2024-08-16,2024-09-25,PT Utama Sentosa,0
+PKT-0443,Dinas Perhubungan,jasa_konstruksi,tender,177900000.0,125927000.0,6,2024-08-29,2024-10-06,PT Bintang Bersama,0
+PKT-0429,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,168604000.0,1,2024-08-18,2024-09-18,PT Cahaya Konstruksi,0
+PKT-0448,Dinas PUPR Kota,barang,penunjukan_langsung,190000000.0,179087000.0,1,2024-05-31,2024-06-15,PT Mandiri Konstruksi,0
+PKT-0092,Dinas Lingkungan Hidup,barang,tender,8342000000.0,7627510000.0,6,2024-11-04,2024-12-15,PT Cahaya Sentosa,0
+PKT-0361,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,4640200000.0,4152854000.0,3,2024-10-18,2024-11-21,PT Sinar Sentosa,0
+PKT-0530,Dinas Sosial,barang,tender,1008400000.0,808624000.0,4,2024-02-29,2024-04-04,PT Utama Bersama,0
+PKT-0126,Sekretariat Daerah,barang,tender,3864700000.0,3421339000.0,5,2024-10-22,2024-11-21,PT Bintang Sentosa,0
+PKT-A017,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,4608900000.0,4563000000.0,1,2024-02-27,2024-03-01,PT Utama Sentosa,1
+PKT-0316,Sekretariat Daerah,barang,tender,1143200000.0,807981000.0,5,2024-07-09,2024-08-08,PT Karya Konstruksi,0
+PKT-0013,Dinas Sosial,jasa_lainnya,penunjukan_langsung,190000000.0,162527000.0,1,2024-01-18,2024-02-14,PT Karya Abadi,0
+PKT-0362,RSUD Daerah,jasa_konsultansi,seleksi,598400000.0,523103000.0,6,2024-10-02,2024-11-15,PT Puncak Abadi,0
+PKT-A036,Dinas Perhubungan,jasa_lainnya,tender,3304300000.0,3205000000.0,2,2024-05-10,2024-05-28,PT Mandiri Bersama,1
+PKT-0481,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,161575000.0,1,2024-01-31,2024-02-17,PT Cahaya Konstruksi,0
+PKT-0239,RSUD Daerah,barang,tender,2623700000.0,2278673000.0,4,2024-05-28,2024-07-06,PT Puncak Teknologi,0
+PKT-A021,Sekretariat Daerah,jasa_lainnya,tender,9870900000.0,9575000000.0,2,2024-06-16,2024-07-04,PT Sinar Sentosa,1
+PKT-0474,Dinas PUPR Kota,jasa_lainnya,tender,1164900000.0,835704000.0,8,2024-02-14,2024-03-09,PT Mandiri Abadi,0
+PKT-0539,RSUD Daerah,jasa_lainnya,tender,1462400000.0,1316782000.0,3,2024-08-28,2024-10-05,PT Lestari Abadi,0
+PKT-0144,Dinas Lingkungan Hidup,jasa_konstruksi,tender,4706100000.0,3361489000.0,4,2024-10-20,2024-11-12,PT Bintang Abadi,0
+PKT-0359,Dinas Lingkungan Hidup,barang,tender,2701800000.0,1953674000.0,4,2024-03-19,2024-04-24,PT Puncak Persada,0
+PKT-0015,Dinas Sosial,barang,tender,1659700000.0,1238547000.0,8,2024-04-14,2024-05-15,PT Sinar Sentosa,0
+PKT-F25,Dinas PUPR Kota,jasa_konstruksi,tender,4370900000.0,4336000000.0,2,2024-11-01,2024-11-03,PT Karya Konstruksi,1
+PKT-0502,Dinas Perhubungan,barang,tender,2959300000.0,2227090000.0,8,2024-01-28,2024-02-21,PT Sinar Abadi,0
+PKT-0209,Dinas Sosial,barang,tender,2186800000.0,1626032000.0,8,2024-01-31,2024-02-21,PT Bintang Abadi,0
+PKT-0132,Dinas Perhubungan,barang,tender,3862000000.0,3098012000.0,5,2024-02-16,2024-03-01,PT Karya Abadi,0
+PKT-0175,Dinas PUPR Kota,barang,tender,1259000000.0,904005000.0,7,2024-04-13,2024-05-19,PT Bintang Persada,0
+PKT-A002,Dinas PUPR Kota,jasa_konstruksi,tender,5673300000.0,5617000000.0,1,2024-05-12,2024-05-15,PT Mandiri Persada,1
+PKT-0192,RSUD Daerah,barang,tender,614700000.0,551327000.0,4,2024-08-25,2024-09-15,PT Utama Teknologi,0
+PKT-0271,Dinas Kesehatan Kabupaten,barang,tender,1367100000.0,961781000.0,3,2024-07-16,2024-08-27,PT Mandiri Sentosa,0
+PKT-0379,Dinas Lingkungan Hidup,jasa_lainnya,tender,1664700000.0,1515175000.0,5,2024-07-26,2024-09-01,PT Karya Persada,0
+PKT-0124,Dinas PUPR Kota,barang,penunjukan_langsung,190000000.0,168401000.0,1,2024-02-25,2024-03-26,PT Maju Konstruksi,0
+PKT-0139,Dinas Lingkungan Hidup,jasa_konstruksi,tender,514600000.0,410333000.0,4,2024-09-01,2024-10-03,PT Karya Persada,0
+PKT-0052,Dinas Sosial,jasa_konstruksi,penunjukan_langsung,190000000.0,174354000.0,1,2024-03-03,2024-04-09,PT Mandiri Sentosa,0
+PKT-0221,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1252300000.0,1122651000.0,8,2024-08-01,2024-09-03,PT Lestari Abadi,0
+PKT-0113,Dinas Sosial,barang,tender,2180300000.0,1821005000.0,3,2024-07-04,2024-07-25,PT Puncak Teknologi,0
+PKT-0266,RSUD Daerah,jasa_konstruksi,tender,6831500000.0,5754429000.0,5,2024-09-17,2024-10-27,PT Karya Sentosa,0
+PKT-0499,Dinas Kesehatan Kabupaten,barang,tender,3638400000.0,3311445000.0,6,2024-02-10,2024-03-02,PT Karya Sentosa,0
+PKT-0273,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,178771000.0,1,2024-05-18,2024-06-23,PT Mandiri Bersama,0
+PKT-0343,Dinas Sosial,jasa_konsultansi,seleksi,4308300000.0,3564476000.0,8,2024-09-12,2024-10-04,PT Maju Bersama,0
+PKT-0257,Dinas PUPR Kota,jasa_lainnya,tender,1037300000.0,886424000.0,5,2024-07-10,2024-08-09,PT Lestari Sentosa,0
+PKT-0512,Dinas Perhubungan,jasa_konstruksi,tender,4125100000.0,3047910000.0,7,2024-01-11,2024-01-27,PT Maju Abadi,0
+PKT-0106,Dinas PUPR Kota,jasa_lainnya,penunjukan_langsung,190000000.0,171100000.0,1,2024-10-25,2024-11-28,PT Lestari Teknologi,0
+PKT-0301,Dinas Pendidikan Provinsi,barang,tender,4710100000.0,3531226000.0,6,2024-11-02,2024-11-22,PT Cahaya Sentosa,0
+PKT-A027,Dinas Pendidikan Provinsi,barang,tender,10142300000.0,9838000000.0,2,2024-03-07,2024-03-25,PT Bintang Persada,1
+PKT-A018,Dinas Lingkungan Hidup,barang,tender,9302200000.0,9023000000.0,2,2024-05-26,2024-06-13,PT Bintang Teknologi,1
+PKT-0241,Dinas Kesehatan Kabupaten,barang,tender,714400000.0,578607000.0,6,2024-03-17,2024-04-15,PT Sejahtera Konstruksi,0
+PKT-0231,Dinas PUPR Kota,jasa_konstruksi,tender,441100000.0,345517000.0,5,2024-01-10,2024-02-16,PT Sinar Konstruksi,0
+PKT-0154,Sekretariat Daerah,barang,penunjukan_langsung,190000000.0,168234000.0,1,2024-05-21,2024-06-12,PT Maju Persada,0
+PKT-0327,Dinas Sosial,jasa_konstruksi,tender,1907300000.0,1704816000.0,8,2024-08-31,2024-09-16,PT Sejahtera Konstruksi,0
+PKT-0538,Dinas Perhubungan,barang,tender,690000000.0,540464000.0,3,2024-03-31,2024-05-03,PT Puncak Konstruksi,0
+PKT-0446,Dinas Pendidikan Provinsi,jasa_lainnya,tender,727300000.0,668007000.0,3,2024-08-07,2024-09-09,PT Sinar Bersama,0
+PKT-0295,Dinas PUPR Kota,jasa_konsultansi,seleksi,10479100000.0,8655297000.0,6,2024-03-05,2024-04-06,PT Cahaya Bersama,0
+PKT-0151,Dinas Pendidikan Provinsi,jasa_lainnya,tender,2695000000.0,2494900000.0,6,2024-09-22,2024-10-30,PT Mandiri Konstruksi,0
+PKT-0428,Sekretariat Daerah,barang,tender,321000000.0,285138000.0,3,2024-02-16,2024-03-09,PT Sinar Bersama,0
+PKT-0164,RSUD Daerah,jasa_lainnya,tender,361700000.0,332160000.0,4,2024-01-26,2024-02-19,PT Karya Persada,0
+PKT-0168,Dinas Lingkungan Hidup,jasa_lainnya,tender,1065000000.0,835103000.0,6,2024-10-23,2024-11-16,PT Utama Teknologi,0
+PKT-0371,Sekretariat Daerah,jasa_lainnya,tender,507700000.0,375537000.0,8,2024-10-19,2024-12-02,PT Utama Konstruksi,0
+PKT-0207,RSUD Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,162901000.0,1,2024-10-23,2024-11-07,PT Mandiri Persada,0
+PKT-0189,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,157077000.0,1,2024-01-12,2024-02-09,PT Sejahtera Persada,0
+PKT-0412,Dinas Perhubungan,jasa_konstruksi,tender,1679600000.0,1546636000.0,7,2024-06-30,2024-08-08,PT Mandiri Persada,0
+PKT-0325,Dinas Sosial,jasa_konsultansi,seleksi,796500000.0,729483000.0,4,2024-06-21,2024-07-14,PT Sejahtera Teknologi,0
+PKT-0146,Dinas Perhubungan,jasa_konstruksi,tender,8037300000.0,6349038000.0,6,2024-06-10,2024-06-26,PT Cahaya Teknologi,0
+PKT-0404,Dinas Kesehatan Kabupaten,barang,tender,1111600000.0,902170000.0,4,2024-06-26,2024-07-28,PT Puncak Persada,0
+PKT-0227,Dinas Lingkungan Hidup,jasa_konstruksi,tender,700900000.0,555145000.0,7,2024-04-27,2024-05-12,PT Maju Teknologi,0
+PKT-0217,Dinas Perhubungan,barang,tender,2455100000.0,1880890000.0,8,2024-07-04,2024-08-15,PT Maju Bersama,0
+PKT-0506,Dinas Lingkungan Hidup,barang,tender,700300000.0,538243000.0,6,2024-10-02,2024-10-22,PT Utama Abadi,0
+PKT-0203,Sekretariat Daerah,jasa_konstruksi,tender,4560000000.0,3866603000.0,8,2024-03-11,2024-04-21,PT Bintang Sentosa,0
+PKT-0299,Dinas Lingkungan Hidup,barang,tender,3448200000.0,2568957000.0,4,2024-04-19,2024-05-11,PT Sinar Abadi,0
+PKT-0548,Dinas Kesehatan Kabupaten,barang,tender,2179900000.0,1641297000.0,5,2024-08-15,2024-09-22,PT Sejahtera Bersama,0
+PKT-0452,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,4784500000.0,4078443000.0,7,2024-04-19,2024-05-09,PT Puncak Teknologi,0
+PKT-0438,RSUD Daerah,barang,tender,648000000.0,478819000.0,6,2024-04-26,2024-06-02,PT Puncak Teknologi,0
+PKT-0439,Dinas Perhubungan,barang,tender,732600000.0,574673000.0,5,2024-05-29,2024-06-13,PT Karya Sentosa,0
+PKT-0480,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,2092500000.0,1578380000.0,6,2024-06-18,2024-07-07,PT Utama Sentosa,0
+PKT-0176,Dinas PUPR Kota,jasa_konstruksi,tender,2834400000.0,2570050000.0,5,2024-02-01,2024-02-21,PT Sejahtera Sentosa,0
+PKT-0552,Dinas Kesehatan Kabupaten,jasa_lainnya,tender,638300000.0,545375000.0,6,2024-01-31,2024-03-07,PT Sinar Persada,0
+PKT-0095,RSUD Daerah,barang,tender,4311500000.0,3137906000.0,7,2024-05-16,2024-06-27,PT Puncak Teknologi,0
+PKT-0230,Dinas Pendidikan Provinsi,jasa_konstruksi,penunjukan_langsung,190000000.0,178113000.0,1,2024-02-27,2024-04-05,PT Bintang Sentosa,0
+PKT-0410,Dinas Kesehatan Kabupaten,barang,tender,686100000.0,591156000.0,5,2024-07-22,2024-08-25,PT Sinar Teknologi,0
+PKT-0281,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,178166000.0,1,2024-09-07,2024-10-01,PT Lestari Persada,0
+PKT-0430,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,176531000.0,1,2024-03-12,2024-04-24,PT Maju Teknologi,0
+PKT-0229,Sekretariat Daerah,jasa_konstruksi,tender,1538100000.0,1380057000.0,6,2024-10-29,2024-12-08,PT Sejahtera Konstruksi,0
+PKT-0101,Dinas Perhubungan,jasa_konsultansi,seleksi,1676300000.0,1376873000.0,4,2024-08-03,2024-09-01,PT Cahaya Sentosa,0
+PKT-0291,RSUD Daerah,jasa_konstruksi,tender,1451600000.0,1311484000.0,6,2024-10-30,2024-12-10,PT Lestari Teknologi,0
+PKT-0547,Dinas Perhubungan,jasa_lainnya,tender,731000000.0,541232000.0,7,2024-06-06,2024-07-10,PT Sinar Bersama,0
+PKT-0367,Dinas PUPR Kota,jasa_lainnya,tender,218700000.0,164556000.0,3,2024-02-09,2024-03-23,PT Karya Bersama,0
+PKT-0054,Sekretariat Daerah,barang,tender,799000000.0,711333000.0,5,2024-10-16,2024-11-24,PT Karya Persada,0
+PKT-0228,Dinas Lingkungan Hidup,jasa_konstruksi,tender,401900000.0,351293000.0,6,2024-06-13,2024-07-13,PT Cahaya Bersama,0
+PKT-0392,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,159668000.0,1,2024-05-02,2024-05-18,PT Utama Persada,0
+PKT-A014,Dinas Perhubungan,jasa_lainnya,tender,5104200000.0,5053000000.0,1,2024-08-11,2024-08-14,PT Maju Bersama,1
+PKT-A035,Dinas Perhubungan,jasa_konstruksi,tender,1536800000.0,1521000000.0,1,2024-03-09,2024-03-12,PT Cahaya Abadi,1
+PKT-0155,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,162500000.0,1,2024-09-22,2024-11-01,PT Utama Konstruksi,0
+PKT-0252,Dinas Perhubungan,barang,tender,273300000.0,233697000.0,4,2024-01-19,2024-03-01,PT Maju Bersama,0
+PKT-0276,RSUD Daerah,barang,tender,3082300000.0,2229884000.0,7,2024-10-06,2024-11-15,PT Lestari Abadi,0
+PKT-0476,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,152649000.0,1,2024-06-20,2024-07-11,PT Sejahtera Bersama,0
+PKT-0159,Sekretariat Daerah,jasa_konsultansi,seleksi,708600000.0,509835000.0,6,2024-02-07,2024-03-17,PT Sinar Bersama,0
+PKT-0272,Dinas Lingkungan Hidup,jasa_konstruksi,penunjukan_langsung,190000000.0,154730000.0,1,2024-08-23,2024-09-25,PT Karya Bersama,0
+PKT-0045,RSUD Daerah,barang,tender,4090400000.0,3285480000.0,6,2024-05-01,2024-06-11,PT Sejahtera Bersama,0
+PKT-A026,Dinas PUPR Kota,jasa_lainnya,tender,2462700000.0,2438000000.0,1,2024-07-07,2024-07-10,PT Utama Bersama,1
+PKT-0114,Dinas PUPR Kota,barang,tender,1058000000.0,773735000.0,8,2024-07-28,2024-08-21,PT Karya Abadi,0
+PKT-0466,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1304700000.0,1059144000.0,6,2024-03-17,2024-04-29,PT Karya Persada,0
+PKT-0212,Dinas Pendidikan Provinsi,barang,penunjukan_langsung,190000000.0,162044000.0,1,2024-11-03,2024-12-12,PT Karya Konstruksi,0
+PKT-0109,Dinas Lingkungan Hidup,barang,tender,823700000.0,647054000.0,7,2024-03-12,2024-04-25,PT Sejahtera Sentosa,0
+PKT-0321,Dinas Lingkungan Hidup,jasa_lainnya,penunjukan_langsung,190000000.0,176866000.0,1,2024-09-08,2024-10-10,PT Puncak Abadi,0
+PKT-0170,Dinas Sosial,barang,tender,3832800000.0,3468970000.0,3,2024-08-30,2024-10-04,PT Lestari Bersama,0
+PKT-0080,Dinas Pendidikan Provinsi,jasa_lainnya,tender,1553100000.0,1398803000.0,7,2024-04-08,2024-05-10,PT Puncak Abadi,0
+PKT-0051,Dinas Kesehatan Kabupaten,barang,tender,548800000.0,478523000.0,6,2024-08-15,2024-09-13,PT Cahaya Bersama,0
+PKT-0085,RSUD Daerah,barang,tender,4145500000.0,3173413000.0,4,2024-02-07,2024-03-14,PT Cahaya Persada,0
+PKT-0009,Dinas Perhubungan,jasa_lainnya,tender,555500000.0,474472000.0,6,2024-02-09,2024-03-02,PT Mandiri Sentosa,0
+PKT-0033,Sekretariat Daerah,barang,tender,136800000.0,123325000.0,3,2024-05-14,2024-06-26,PT Karya Persada,0
+PKT-0100,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,166367000.0,1,2024-08-31,2024-09-24,PT Lestari Teknologi,0
+PKT-0110,Dinas Perhubungan,jasa_lainnya,tender,598400000.0,549157000.0,6,2024-11-02,2024-11-27,PT Mandiri Sentosa,0
+PKT-0137,Dinas Sosial,jasa_lainnya,tender,1550200000.0,1262956000.0,7,2024-04-27,2024-05-12,PT Utama Bersama,0
+PKT-0331,RSUD Daerah,barang,tender,917300000.0,645130000.0,8,2024-08-31,2024-09-18,PT Puncak Konstruksi,0
+PKT-0223,RSUD Daerah,jasa_lainnya,tender,2868400000.0,2413463000.0,3,2024-06-11,2024-07-13,PT Cahaya Konstruksi,0
+PKT-0029,RSUD Daerah,barang,tender,126300000.0,104426000.0,6,2024-03-21,2024-04-24,PT Karya Teknologi,0
+PKT-0288,Sekretariat Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,162437000.0,1,2024-09-03,2024-10-07,PT Sejahtera Konstruksi,0
+PKT-0528,Dinas Sosial,jasa_lainnya,tender,773500000.0,567328000.0,7,2024-06-12,2024-07-04,PT Mandiri Konstruksi,0
+PKT-0056,Dinas Perhubungan,jasa_konstruksi,penunjukan_langsung,190000000.0,172504000.0,1,2024-07-14,2024-08-12,PT Karya Sentosa,0
+PKT-0157,Dinas Sosial,jasa_konstruksi,tender,748000000.0,655965000.0,5,2024-04-18,2024-05-25,PT Karya Konstruksi,0
+PKT-0540,RSUD Daerah,jasa_lainnya,tender,1345400000.0,1146518000.0,3,2024-08-13,2024-08-27,PT Cahaya Konstruksi,0
+PKT-0551,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,154564000.0,1,2024-07-27,2024-08-30,PT Bintang Konstruksi,0
+PKT-0311,Sekretariat Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,156182000.0,1,2024-02-14,2024-03-26,PT Puncak Bersama,0
+PKT-0049,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,1392100000.0,1082865000.0,3,2024-08-11,2024-09-04,PT Karya Persada,0
+PKT-0084,RSUD Daerah,jasa_konstruksi,tender,923200000.0,774031000.0,7,2024-06-01,2024-06-21,PT Maju Persada,0
+PKT-0536,Sekretariat Daerah,jasa_konstruksi,tender,3799200000.0,3019477000.0,3,2024-04-25,2024-05-24,PT Bintang Konstruksi,0
+PKT-0034,Dinas Perhubungan,jasa_konstruksi,tender,393500000.0,335549000.0,5,2024-06-18,2024-07-26,PT Mandiri Bersama,0
+PKT-0036,Dinas Lingkungan Hidup,jasa_lainnya,tender,425600000.0,323832000.0,8,2024-03-27,2024-05-05,PT Lestari Abadi,0
+PKT-0332,Dinas Pendidikan Provinsi,jasa_konsultansi,penunjukan_langsung,190000000.0,176182000.0,1,2024-07-03,2024-07-18,PT Maju Bersama,0
+PKT-0064,Dinas PUPR Kota,jasa_konstruksi,tender,291100000.0,240639000.0,8,2024-01-16,2024-02-17,PT Maju Teknologi,0
+PKT-0414,Dinas Kesehatan Kabupaten,barang,tender,656600000.0,466239000.0,4,2024-10-07,2024-11-20,PT Sinar Bersama,0
+PKT-0385,Dinas Kesehatan Kabupaten,barang,tender,1125100000.0,819111000.0,6,2024-05-26,2024-06-20,PT Bintang Konstruksi,0
+PKT-0544,Sekretariat Daerah,barang,tender,9397100000.0,7117028000.0,7,2024-02-28,2024-04-03,PT Bintang Persada,0
+PKT-0323,Sekretariat Daerah,jasa_lainnya,tender,1228700000.0,912452000.0,6,2024-11-04,2024-12-14,PT Utama Teknologi,0
+PKT-0373,Dinas PUPR Kota,barang,penunjukan_langsung,190000000.0,167217000.0,1,2024-06-11,2024-07-22,PT Bintang Sentosa,0
+PKT-0449,Dinas Kesehatan Kabupaten,barang,tender,383300000.0,271827000.0,4,2024-10-14,2024-11-27,PT Sinar Bersama,0
+PKT-0235,RSUD Daerah,barang,tender,389400000.0,359936000.0,7,2024-05-18,2024-06-22,PT Bintang Persada,0
+PKT-0413,Dinas Sosial,jasa_lainnya,tender,652300000.0,507334000.0,4,2024-04-28,2024-05-26,PT Puncak Bersama,0
+PKT-A033,Dinas Sosial,barang,tender,8366700000.0,8116000000.0,2,2024-08-03,2024-08-21,PT Bintang Bersama,1
+PKT-0344,Dinas Pendidikan Provinsi,barang,tender,342400000.0,278490000.0,5,2024-09-24,2024-10-28,PT Utama Bersama,0
+PKT-0046,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,173790000.0,1,2024-05-15,2024-06-13,PT Bintang Bersama,0
+PKT-0425,Dinas Pendidikan Provinsi,barang,penunjukan_langsung,190000000.0,173558000.0,1,2024-03-13,2024-04-08,PT Bintang Teknologi,0
+PKT-0304,Dinas PUPR Kota,barang,tender,4466100000.0,3466677000.0,8,2024-09-17,2024-10-10,PT Lestari Abadi,0
+PKT-0541,RSUD Daerah,jasa_konstruksi,tender,1547400000.0,1211700000.0,3,2024-07-15,2024-08-10,PT Bintang Bersama,0
+PKT-0178,Dinas Sosial,jasa_konstruksi,penunjukan_langsung,190000000.0,157373000.0,1,2024-07-17,2024-08-23,PT Bintang Teknologi,0
+PKT-0220,Dinas Perhubungan,jasa_konstruksi,tender,457400000.0,418382000.0,5,2024-08-17,2024-09-10,PT Lestari Teknologi,0
+PKT-0533,Dinas Lingkungan Hidup,barang,tender,817800000.0,754139000.0,7,2024-05-24,2024-06-22,PT Puncak Teknologi,0
+PKT-0297,Dinas PUPR Kota,barang,tender,1158000000.0,1027672000.0,4,2024-08-19,2024-09-22,PT Puncak Persada,0
+PKT-0022,Dinas Sosial,jasa_konsultansi,penunjukan_langsung,190000000.0,159186000.0,1,2024-07-15,2024-08-04,PT Bintang Bersama,0
+PKT-0249,RSUD Daerah,jasa_lainnya,tender,1306100000.0,1116351000.0,6,2024-10-19,2024-12-02,PT Sejahtera Teknologi,0
+PKT-A024,Dinas Kesehatan Kabupaten,barang,tender,9984400000.0,9685000000.0,2,2024-09-13,2024-10-01,PT Maju Abadi,1
+PKT-0421,Dinas Lingkungan Hidup,jasa_konstruksi,tender,1316800000.0,1214521000.0,3,2024-04-02,2024-04-17,PT Puncak Konstruksi,0
+PKT-0326,Dinas Sosial,jasa_konstruksi,tender,2646700000.0,2290820000.0,7,2024-03-23,2024-05-03,PT Bintang Abadi,0
+PKT-0310,Dinas Perhubungan,barang,tender,921000000.0,764304000.0,4,2024-05-10,2024-06-08,PT Utama Persada,0
+PKT-0200,Dinas Lingkungan Hidup,jasa_lainnya,tender,1531300000.0,1408079000.0,5,2024-07-25,2024-08-27,PT Cahaya Abadi,0
+PKT-0451,Dinas PUPR Kota,jasa_konstruksi,tender,1290000000.0,1005301000.0,7,2024-07-07,2024-08-14,PT Maju Bersama,0
+PKT-0138,Dinas Pendidikan Provinsi,jasa_lainnya,tender,442600000.0,397486000.0,6,2024-06-16,2024-07-03,PT Cahaya Bersama,0
+PKT-0025,Dinas Lingkungan Hidup,jasa_konsultansi,seleksi,5016200000.0,4174722000.0,7,2024-01-18,2024-02-09,PT Sinar Teknologi,0
+PKT-0400,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,2906700000.0,2420995000.0,7,2024-07-01,2024-07-16,PT Mandiri Teknologi,0
+PKT-0444,Dinas Lingkungan Hidup,jasa_lainnya,penunjukan_langsung,190000000.0,153184000.0,1,2024-06-30,2024-08-11,PT Puncak Abadi,0
+PKT-0185,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,858400000.0,744315000.0,3,2024-04-02,2024-05-12,PT Utama Teknologi,0
+PKT-0206,RSUD Daerah,barang,tender,1541200000.0,1396861000.0,4,2024-09-12,2024-10-02,PT Utama Konstruksi,0
+PKT-0135,Sekretariat Daerah,barang,penunjukan_langsung,190000000.0,162801000.0,1,2024-05-26,2024-06-13,PT Maju Bersama,0
+PKT-0300,Dinas Perhubungan,barang,tender,3718100000.0,2610705000.0,6,2024-01-29,2024-03-03,PT Sinar Teknologi,0
+PKT-0117,Dinas PUPR Kota,barang,penunjukan_langsung,190000000.0,176323000.0,1,2024-03-13,2024-04-03,PT Maju Teknologi,0
+PKT-0213,Dinas Sosial,jasa_konsultansi,seleksi,2879100000.0,2492140000.0,5,2024-01-11,2024-02-23,PT Sejahtera Konstruksi,0
+PKT-A013,Dinas Sosial,jasa_konstruksi,penunjukan_langsung,900000000.0,882000000.0,1,2024-02-13,2024-02-15,PT Mandiri Teknologi,1
+PKT-A020,Dinas PUPR Kota,jasa_konstruksi,tender,4965100000.0,4915000000.0,1,2024-02-17,2024-02-20,PT Utama Abadi,1
+PKT-A019,Dinas Pendidikan Provinsi,barang,penunjukan_langsung,900000000.0,882000000.0,1,2024-08-08,2024-08-10,PT Utama Konstruksi,1
+PKT-0468,RSUD Daerah,jasa_konstruksi,tender,792400000.0,576879000.0,5,2024-08-08,2024-08-25,PT Sejahtera Abadi,0
+PKT-A007,Dinas Pendidikan Provinsi,jasa_konstruksi,penunjukan_langsung,900000000.0,882000000.0,1,2024-05-11,2024-05-13,PT Sejahtera Bersama,1
+PKT-0232,Dinas Perhubungan,jasa_lainnya,tender,2166700000.0,1786276000.0,8,2024-01-30,2024-02-22,PT Sinar Sentosa,0
+PKT-0406,Dinas Kesehatan Kabupaten,barang,tender,828200000.0,664138000.0,5,2024-08-03,2024-09-10,PT Lestari Sentosa,0
+PKT-0218,Sekretariat Daerah,jasa_lainnya,tender,6881800000.0,5950815000.0,7,2024-04-09,2024-05-14,PT Sinar Sentosa,0
+PKT-0057,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1733700000.0,1554643000.0,6,2024-05-26,2024-06-20,PT Puncak Persada,0
+PKT-0318,Sekretariat Daerah,jasa_konstruksi,tender,1249900000.0,1108051000.0,6,2024-04-21,2024-06-02,PT Lestari Persada,0
+PKT-0184,Dinas Lingkungan Hidup,jasa_konsultansi,penunjukan_langsung,190000000.0,158778000.0,1,2024-07-06,2024-08-03,PT Sinar Teknologi,0
+PKT-0527,Dinas PUPR Kota,jasa_konsultansi,seleksi,1645300000.0,1351218000.0,8,2024-06-01,2024-07-06,PT Maju Konstruksi,0
+PKT-0525,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,433200000.0,319320000.0,6,2024-03-27,2024-04-24,PT Sejahtera Bersama,0
+PKT-0341,RSUD Daerah,jasa_konstruksi,tender,492000000.0,409456000.0,4,2024-01-10,2024-02-05,PT Mandiri Abadi,0
+PKT-0182,Dinas PUPR Kota,barang,tender,6148200000.0,4848200000.0,4,2024-06-10,2024-07-19,PT Utama Bersama,0
+PKT-0098,Dinas PUPR Kota,jasa_konstruksi,tender,390600000.0,309337000.0,4,2024-08-04,2024-09-17,PT Maju Bersama,0
+PKT-0115,Dinas Perhubungan,jasa_konstruksi,penunjukan_langsung,190000000.0,172422000.0,1,2024-07-04,2024-08-17,PT Maju Persada,0
+PKT-0398,Sekretariat Daerah,barang,penunjukan_langsung,190000000.0,167689000.0,1,2024-01-28,2024-02-21,PT Utama Teknologi,0
+PKT-0486,RSUD Daerah,jasa_lainnya,tender,1007000000.0,886261000.0,3,2024-06-30,2024-07-22,PT Karya Konstruksi,0
+PKT-0279,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,785200000.0,596319000.0,3,2024-03-18,2024-04-22,PT Karya Abadi,0
+PKT-0433,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1018800000.0,745609000.0,6,2024-06-18,2024-07-18,PT Karya Bersama,0
+PKT-0119,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,407100000.0,327663000.0,3,2024-07-17,2024-08-03,PT Puncak Sentosa,0
+PKT-0021,Sekretariat Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,170998000.0,1,2024-07-25,2024-08-19,PT Utama Abadi,0
+PKT-0171,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,1614200000.0,1355845000.0,6,2024-08-05,2024-09-18,PT Puncak Sentosa,0
+PKT-0402,Dinas Lingkungan Hidup,barang,tender,1904400000.0,1381633000.0,4,2024-04-12,2024-04-30,PT Maju Konstruksi,0
+PKT-0390,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,158959000.0,1,2024-08-25,2024-09-09,PT Utama Bersama,0
+PKT-F05,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,2194300000.0,2164000000.0,1,2024-03-16,2024-03-18,PT Karya Abadi,1
+PKT-0055,Dinas Sosial,jasa_konstruksi,tender,589100000.0,427449000.0,3,2024-08-31,2024-10-06,PT Maju Konstruksi,0
+PKT-0177,Dinas Sosial,jasa_konstruksi,tender,3217500000.0,2427714000.0,3,2024-01-11,2024-02-21,PT Utama Abadi,0
+PKT-0488,Sekretariat Daerah,jasa_konstruksi,tender,3212000000.0,2670230000.0,6,2024-09-29,2024-10-15,PT Maju Sentosa,0
+PKT-0328,Sekretariat Daerah,jasa_lainnya,tender,1821600000.0,1656897000.0,7,2024-03-16,2024-04-18,PT Maju Persada,0
+PKT-0195,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,1553700000.0,1439988000.0,5,2024-02-10,2024-03-25,PT Bintang Persada,0
+PKT-0199,Dinas Lingkungan Hidup,jasa_konstruksi,tender,2322900000.0,1964470000.0,5,2024-03-20,2024-04-08,PT Puncak Teknologi,0
+PKT-0471,Dinas PUPR Kota,jasa_konsultansi,seleksi,3166100000.0,2652928000.0,6,2024-06-08,2024-07-07,PT Cahaya Konstruksi,0
+PKT-F20,Dinas PUPR Kota,jasa_konstruksi,tender,3655900000.0,3570000000.0,2,2024-01-19,2024-01-21,PT Karya Konstruksi,1
+PKT-0518,Dinas PUPR Kota,jasa_konstruksi,tender,844000000.0,687502000.0,3,2024-05-08,2024-05-26,PT Karya Teknologi,0
+PKT-0353,Sekretariat Daerah,jasa_konstruksi,tender,5739300000.0,4949896000.0,5,2024-03-14,2024-04-03,PT Lestari Abadi,0
+PKT-0183,Dinas PUPR Kota,jasa_lainnya,tender,1304700000.0,1160467000.0,8,2024-03-24,2024-04-15,PT Mandiri Konstruksi,0
+PKT-0267,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,177847000.0,1,2024-09-12,2024-09-29,PT Bintang Persada,0
+PKT-0493,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,169196000.0,1,2024-08-24,2024-10-02,PT Puncak Sentosa,0
+PKT-0131,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,175918000.0,1,2024-02-23,2024-03-31,PT Karya Konstruksi,0
+PKT-0339,Dinas Pendidikan Provinsi,jasa_konsultansi,seleksi,864400000.0,672927000.0,8,2024-06-14,2024-07-19,PT Lestari Abadi,0
+PKT-0523,Dinas Pendidikan Provinsi,jasa_konsultansi,penunjukan_langsung,190000000.0,157727000.0,1,2024-07-09,2024-07-23,PT Cahaya Sentosa,0
+PKT-0490,Dinas PUPR Kota,barang,tender,1520100000.0,1291677000.0,7,2024-04-18,2024-05-15,PT Mandiri Teknologi,0
+PKT-0194,RSUD Daerah,barang,tender,358900000.0,309889000.0,7,2024-06-08,2024-06-25,PT Mandiri Konstruksi,0
+PKT-0141,Dinas PUPR Kota,jasa_konstruksi,tender,816900000.0,636413000.0,4,2024-01-19,2024-02-09,PT Karya Konstruksi,0
+PKT-0417,Dinas Sosial,jasa_konstruksi,penunjukan_langsung,190000000.0,154429000.0,1,2024-04-11,2024-05-21,PT Utama Abadi,0
+PKT-0477,Dinas Pendidikan Provinsi,jasa_lainnya,tender,1183500000.0,841646000.0,7,2024-07-23,2024-09-04,PT Karya Persada,0
+PKT-0153,Dinas Pendidikan Provinsi,barang,penunjukan_langsung,190000000.0,160398000.0,1,2024-08-21,2024-09-23,PT Mandiri Teknologi,0
+PKT-0549,Dinas Lingkungan Hidup,barang,penunjukan_langsung,190000000.0,169067000.0,1,2024-07-28,2024-09-08,PT Karya Abadi,0
+PKT-0011,Dinas Sosial,jasa_konstruksi,penunjukan_langsung,190000000.0,158624000.0,1,2024-07-28,2024-08-27,PT Sinar Bersama,0
+PKT-0270,Dinas PUPR Kota,jasa_konsultansi,seleksi,737400000.0,601027000.0,4,2024-03-09,2024-04-04,PT Sinar Konstruksi,0
+PKT-0097,Dinas Sosial,barang,tender,729200000.0,649067000.0,4,2024-10-14,2024-11-04,PT Maju Sentosa,0
+PKT-0211,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,748400000.0,643981000.0,6,2024-05-18,2024-06-02,PT Cahaya Sentosa,0
+PKT-A030,Dinas Sosial,jasa_konstruksi,tender,10849900000.0,10524000000.0,2,2024-05-13,2024-05-31,PT Bintang Konstruksi,1
+PKT-F14,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,5235800000.0,5061000000.0,2,2024-11-04,2024-11-07,PT Karya Bersama,1
+PKT-0333,Dinas PUPR Kota,jasa_konsultansi,seleksi,1883900000.0,1591957000.0,4,2024-08-27,2024-09-14,PT Utama Konstruksi,0
+PKT-0076,RSUD Daerah,jasa_konstruksi,tender,1259600000.0,1001383000.0,8,2024-08-05,2024-09-11,PT Cahaya Bersama,0
+PKT-0078,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,175947000.0,1,2024-02-04,2024-03-13,PT Karya Teknologi,0
+PKT-0264,Dinas Lingkungan Hidup,barang,tender,882800000.0,722661000.0,5,2024-11-03,2024-11-22,PT Bintang Bersama,0
+PKT-0150,Dinas Pendidikan Provinsi,barang,penunjukan_langsung,190000000.0,173686000.0,1,2024-09-28,2024-11-05,PT Sinar Persada,0
+PKT-0515,Dinas Lingkungan Hidup,jasa_lainnya,tender,467700000.0,374450000.0,6,2024-01-31,2024-03-13,PT Bintang Bersama,0
+PKT-F23,Dinas PUPR Kota,jasa_konstruksi,tender,5775800000.0,5665000000.0,1,2024-07-13,2024-07-14,PT Karya Konstruksi,1
+PKT-0470,Sekretariat Daerah,barang,tender,991200000.0,911186000.0,6,2024-10-20,2024-11-23,PT Bintang Persada,0
+PKT-0462,Dinas Lingkungan Hidup,jasa_konstruksi,tender,3560700000.0,2743576000.0,7,2024-09-23,2024-10-30,PT Lestari Sentosa,0
+PKT-0254,Sekretariat Daerah,barang,penunjukan_langsung,190000000.0,167342000.0,1,2024-06-02,2024-06-25,PT Sinar Sentosa,0
+PKT-0370,RSUD Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,161659000.0,1,2024-05-13,2024-06-24,PT Bintang Abadi,0
+PKT-0322,Dinas Perhubungan,barang,penunjukan_langsung,190000000.0,164329000.0,1,2024-10-12,2024-10-29,PT Maju Sentosa,0
+PKT-0152,Dinas Perhubungan,jasa_konstruksi,tender,2068000000.0,1485641000.0,8,2024-01-15,2024-02-07,PT Lestari Sentosa,0
+PKT-0303,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,287000000.0,258362000.0,7,2024-10-04,2024-11-08,PT Puncak Teknologi,0
+PKT-0191,Dinas PUPR Kota,jasa_konsultansi,seleksi,1669900000.0,1305241000.0,8,2024-10-21,2024-11-15,PT Puncak Bersama,0
+PKT-0349,RSUD Daerah,barang,tender,1537100000.0,1210732000.0,6,2024-08-05,2024-08-23,PT Maju Abadi,0
+PKT-0244,Dinas Sosial,jasa_konstruksi,tender,1011000000.0,869958000.0,7,2024-10-13,2024-10-31,PT Cahaya Sentosa,0
+PKT-0088,Dinas Perhubungan,barang,tender,2336900000.0,1890374000.0,5,2024-08-12,2024-09-21,PT Karya Sentosa,0
+PKT-0557,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,508100000.0,407214000.0,8,2024-10-15,2024-11-04,PT Bintang Teknologi,0
+PKT-0419,Dinas Sosial,jasa_lainnya,tender,2361800000.0,1982261000.0,6,2024-07-23,2024-08-20,PT Sejahtera Sentosa,0
+PKT-0289,Sekretariat Daerah,jasa_konstruksi,tender,559300000.0,411480000.0,4,2024-09-27,2024-11-01,PT Mandiri Konstruksi,0
+PKT-0167,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,403700000.0,324911000.0,3,2024-01-17,2024-02-01,PT Bintang Bersama,0
+PKT-F21,Dinas PUPR Kota,jasa_konstruksi,tender,2907100000.0,2805000000.0,2,2024-01-28,2024-01-29,PT Karya Konstruksi,1
+PKT-0156,Sekretariat Daerah,barang,tender,331900000.0,284717000.0,6,2024-08-30,2024-09-28,PT Mandiri Persada,0
+PKT-0357,RSUD Daerah,jasa_konstruksi,tender,4576300000.0,3788876000.0,6,2024-03-09,2024-04-14,PT Karya Sentosa,0
+PKT-0382,Dinas Sosial,jasa_konsultansi,seleksi,11936000000.0,10002691000.0,5,2024-10-20,2024-11-30,PT Lestari Teknologi,0
+PKT-0280,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,739900000.0,531598000.0,6,2024-07-23,2024-08-10,PT Maju Bersama,0
+PKT-0127,Dinas Sosial,barang,tender,1098500000.0,825362000.0,3,2024-06-26,2024-07-12,PT Sinar Persada,0
+PKT-0023,Dinas PUPR Kota,barang,tender,496800000.0,451144000.0,5,2024-04-20,2024-05-19,PT Sinar Bersama,0
+PKT-0283,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,167975000.0,1,2024-02-15,2024-03-11,PT Mandiri Bersama,0
+PKT-0472,Dinas Perhubungan,barang,tender,3017500000.0,2499487000.0,7,2024-03-11,2024-04-06,PT Puncak Abadi,0
+PKT-0368,RSUD Daerah,barang,tender,2587400000.0,1886020000.0,7,2024-05-08,2024-06-03,PT Bintang Bersama,0
+PKT-0026,RSUD Daerah,jasa_konsultansi,seleksi,1357100000.0,1255645000.0,5,2024-08-01,2024-09-10,PT Maju Persada,0
+PKT-0197,Dinas PUPR Kota,jasa_konstruksi,tender,2521600000.0,2199862000.0,4,2024-03-31,2024-05-13,PT Sinar Konstruksi,0
+PKT-0065,Dinas Lingkungan Hidup,barang,tender,788500000.0,704178000.0,6,2024-07-13,2024-08-14,PT Utama Bersama,0
+PKT-0016,Dinas Perhubungan,barang,tender,1733800000.0,1577599000.0,7,2024-01-20,2024-02-15,PT Bintang Bersama,0
+PKT-0467,Sekretariat Daerah,jasa_konstruksi,tender,451400000.0,326325000.0,4,2024-04-24,2024-05-11,PT Sejahtera Teknologi,0
+PKT-0298,Dinas PUPR Kota,jasa_lainnya,tender,3131100000.0,2386507000.0,3,2024-10-18,2024-11-15,PT Cahaya Sentosa,0
+PKT-0337,Dinas Perhubungan,jasa_konsultansi,penunjukan_langsung,190000000.0,154688000.0,1,2024-07-25,2024-08-14,PT Sejahtera Konstruksi,0
+PKT-0027,Dinas PUPR Kota,jasa_konstruksi,tender,1594000000.0,1276774000.0,4,2024-02-29,2024-04-07,PT Cahaya Sentosa,0
+PKT-0044,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,534300000.0,496988000.0,4,2024-06-07,2024-06-30,PT Bintang Bersama,0
+PKT-0498,Dinas Sosial,barang,tender,2543200000.0,1967399000.0,3,2024-01-18,2024-02-20,PT Mandiri Persada,0
+PKT-0516,Dinas Kesehatan Kabupaten,jasa_konstruksi,penunjukan_langsung,190000000.0,178345000.0,1,2024-10-02,2024-11-03,PT Karya Konstruksi,0
+PKT-A008,Dinas Pendidikan Provinsi,barang,tender,11548800000.0,11433000000.0,1,2024-03-16,2024-03-19,PT Bintang Bersama,1
+PKT-F01,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,1376200000.0,1347000000.0,2,2024-04-19,2024-04-22,PT Karya Abadi,1
+PKT-0455,Dinas Perhubungan,jasa_konstruksi,tender,1290900000.0,906928000.0,7,2024-02-03,2024-03-15,PT Karya Sentosa,0
+PKT-0388,RSUD Daerah,jasa_konstruksi,tender,1197400000.0,958626000.0,3,2024-07-09,2024-08-17,PT Sejahtera Sentosa,0
+PKT-0072,Dinas Perhubungan,jasa_lainnya,penunjukan_langsung,190000000.0,153167000.0,1,2024-03-15,2024-04-16,PT Mandiri Persada,0
+PKT-0543,Dinas Kesehatan Kabupaten,jasa_konsultansi,penunjukan_langsung,190000000.0,175710000.0,1,2024-03-24,2024-04-17,PT Karya Abadi,0
+PKT-0457,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,227200000.0,172862000.0,3,2024-10-14,2024-11-16,PT Sejahtera Sentosa,0
+PKT-0432,RSUD Daerah,barang,tender,765100000.0,657545000.0,7,2024-09-26,2024-10-25,PT Sejahtera Bersama,0
+PKT-0265,Dinas PUPR Kota,jasa_konstruksi,tender,1524900000.0,1268593000.0,8,2024-03-08,2024-04-15,PT Maju Sentosa,0
+PKT-0210,RSUD Daerah,jasa_konstruksi,tender,623700000.0,500521000.0,8,2024-09-02,2024-09-27,PT Mandiri Bersama,0
+PKT-0317,Dinas Perhubungan,jasa_konstruksi,tender,1068800000.0,862659000.0,5,2024-03-16,2024-04-15,PT Puncak Bersama,0
+PKT-0514,RSUD Daerah,barang,tender,646500000.0,520953000.0,4,2024-09-29,2024-10-18,PT Sejahtera Persada,0
+PKT-0314,Sekretariat Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,173814000.0,1,2024-05-15,2024-05-31,PT Maju Sentosa,0
+PKT-0535,Dinas PUPR Kota,barang,penunjukan_langsung,190000000.0,159129000.0,1,2024-03-25,2024-04-16,PT Cahaya Persada,0
+PKT-0320,Dinas Sosial,jasa_konstruksi,tender,1687400000.0,1421652000.0,4,2024-09-18,2024-10-05,PT Mandiri Abadi,0
+PKT-0008,Dinas PUPR Kota,jasa_konsultansi,penunjukan_langsung,190000000.0,176201000.0,1,2024-03-28,2024-05-03,PT Maju Abadi,0
+PKT-0394,Sekretariat Daerah,barang,tender,356700000.0,288344000.0,8,2024-03-01,2024-03-26,PT Bintang Persada,0
+PKT-0142,RSUD Daerah,barang,tender,2293800000.0,1833938000.0,4,2024-01-28,2024-03-11,PT Sejahtera Abadi,0
+PKT-0087,Sekretariat Daerah,barang,tender,905100000.0,656833000.0,5,2024-01-30,2024-02-20,PT Mandiri Teknologi,0
+PKT-0479,Dinas Lingkungan Hidup,barang,tender,185100000.0,145198000.0,7,2024-02-05,2024-03-02,PT Utama Bersama,0
+PKT-0504,Dinas PUPR Kota,jasa_konstruksi,penunjukan_langsung,190000000.0,175840000.0,1,2024-05-22,2024-06-27,PT Sinar Sentosa,0
+PKT-0216,Dinas Pendidikan Provinsi,barang,tender,545400000.0,409825000.0,5,2024-09-12,2024-10-09,PT Puncak Persada,0
+PKT-A003,Dinas Kesehatan Kabupaten,jasa_konstruksi,tender,6666300000.0,6466000000.0,2,2024-08-20,2024-09-07,PT Sinar Sentosa,1
+PKT-F02,Dinas Pendidikan Provinsi,jasa_konstruksi,tender,3005000000.0,2879000000.0,1,2024-02-09,2024-02-10,PT Karya Abadi,1
+PKT-0399,Dinas Kesehatan Kabupaten,barang,tender,934800000.0,713037000.0,6,2024-06-08,2024-06-25,PT Utama Teknologi,0
+PKT-0491,Sekretariat Daerah,jasa_lainnya,tender,1597900000.0,1247223000.0,6,2024-04-25,2024-05-13,PT Lestari Persada,0
+PKT-0253,RSUD Daerah,barang,tender,992600000.0,856930000.0,3,2024-06-30,2024-07-27,PT Puncak Teknologi,0
+PKT-0469,Dinas Kesehatan Kabupaten,barang,tender,450300000.0,348306000.0,7,2024-06-16,2024-07-17,PT Cahaya Abadi,0
+PKT-0358,Sekretariat Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,161549000.0,1,2024-01-26,2024-03-02,PT Sinar Konstruksi,0
+PKT-0255,RSUD Daerah,jasa_konstruksi,penunjukan_langsung,190000000.0,170706000.0,1,2024-02-12,2024-03-04,PT Mandiri Abadi,0
+PKT-0277,Dinas Lingkungan Hidup,barang,tender,791500000.0,674355000.0,7,2024-07-21,2024-08-10,PT Lestari Bersama,0
+PKT-0179,Dinas Pendidikan Provinsi,barang,tender,885200000.0,814631000.0,7,2024-09-02,2024-09-16,PT Karya Bersama,0
+PKT-0282,RSUD Daerah,jasa_konsultansi,penunjukan_langsung,190000000.0,153554000.0,1,2024-06-03,2024-06-30,PT Utama Bersama,0
+PKT-0391,Dinas Pendidikan Provinsi,barang,tender,4811800000.0,3684884000.0,8,2024-08-15,2024-09-25,PT Puncak Konstruksi,0
+PKT-0509,Dinas PUPR Kota,barang,tender,3061100000.0,2621079000.0,8,2024-06-22,2024-07-29,PT Sinar Sentosa,0
+PKT-A006,Dinas Lingkungan Hidup,jasa_konsultansi,tender,8867300000.0,8601000000.0,2,2024-05-27,2024-06-14,PT Sinar Teknologi,1
+PKT-0130,Dinas Kesehatan Kabupaten,jasa_konsultansi,seleksi,9391200000.0,8396741000.0,3,2024-01-17,2024-02-26,PT Maju Abadi,0
+PKT-0145,Dinas Kesehatan Kabupaten,barang,penunjukan_langsung,190000000.0,172493000.0,1,2024-07-10,2024-08-20,PT Maju Abadi,0
+PKT-0073,Dinas Sosial,barang,tender,3045000000.0,2197496000.0,5,2024-03-05,2024-04-17,PT Karya Konstruksi,0
+PKT-0236,Dinas Perhubungan,jasa_konsultansi,seleksi,1505100000.0,1190524000.0,3,2024-08-07,2024-09-05,PT Karya Sentosa,0
+PKT-0038,RSUD Daerah,jasa_lainnya,penunjukan_langsung,190000000.0,169031000.0,1,2024-09-27,2024-10-27,PT Mandiri Abadi,0
